@@ -52,7 +52,7 @@ modal run --detach modal_app.py --prueba
 modal run --detach modal_app.py
 ```
 
-Con `--detach` la corrida sigue en Modal aunque se cierre la terminal o se apague la computadora.
+Con `--detach` la corrida sigue en Modal aunque se cierre la terminal o se apague la computadora. El comando lanza la corrida y termina en segundos; desde ese momento se puede cerrar la terminal.
 
 ### 4. Ver el avance
 

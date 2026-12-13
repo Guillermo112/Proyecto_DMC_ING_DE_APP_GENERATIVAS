@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "H207",
+  "pedido": "Haz una historieta sobre un falso técnico que quiere 'arreglar' una pantalla de rescate.",
+  "guion": {
+   "titulo": "El antivirus del desconocido",
+   "tema": "ransomware",
+   "regla_id": "R31",
+   "leccion": "Si tu equipo muestra archivos bloqueados o un mensaje de rescate, desconéctalo de la red y avisa de inmediato a seguridad; no intentes arreglarlo tú.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] in a parked car outside a bank branch, typing on a laptop with a small USB stick beside it",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Mi virus ya bloqueó su PC. Ahora entro como técnico con mi 'antivirus'."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at her personal banking desk, a red screen with a countdown on her monitor as [PESCADOR] approaches",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿Qué es esto? ¡Mi pantalla se puso roja y corre un reloj!"},
+      {"personaje": "El Pescador", "texto": "Soy técnico. ¡Si no lo limpio en diez minutos, pierde todos sus archivos!"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] reaching for a USB stick that [PESCADOR] holds out across her desk",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿Diez minutos? Está bien, ponga su antivirus y arreglémoslo ya."},
+      {"personaje": "Narrador", "texto": "La prisa empuja a arreglarlo a la carrera, justo lo que él necesita."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] stopping her hand mid-air, staring at file icons with strange endings on her monitor",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Espere: mis archivos cambiaron de extensión y piden un pago. ¡Es un rescate!"}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] kneeling under her desk, unplugging the blue network cable from her computer",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Desconecto el cable, apago el Wi-Fi y llamo a seguridad. Aquí nadie toca nada."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] at her personal banking desk smiling with arms crossed, the dark monitor and loose cable beside her",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Seguridad ya viene... y el 'técnico' se esfumó con su USB."},
+      {"personaje": "Narrador", "texto": "¿Pantalla de rescate? Desconecta cable y Wi-Fi y avisa a seguridad sin tocar más."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Tu monitor muestra un rescate y un desconocido ofrece limpiarlo con su USB. ¿Qué haces?",
+    "opciones": ["A) Desconecto cable y Wi-Fi y aviso a seguridad", "B) Dejo que lo limpie rápido con su USB", "C) Reinicio el equipo para ver si se quita"],
+    "respuesta": "A"
+   }
+  }
+ },
+ {
+  "id": "H208",
+  "pedido": "laptops de supuestos auditores en la red de la agencia",
+  "guion": {
+   "titulo": "El auditor del cable",
+   "tema": "red_interna",
+   "regla_id": "R34",
+   "leccion": "Ningún proveedor ni visitante conecta su laptop a la red de {BANCO}: indícale el segmento para proveedores y avisa a TI.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] in a building hallway adjusting a fake visitor lanyard, a laptop bag on his shoulder",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Con este fotocheck de 'auditor de casa matriz', nadie me pide permiso."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at a meeting room door as [PESCADOR] points at a free network port on the wall",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Vengo de casa matriz. Conecto mi laptop aquí y reviso todo rapidito."},
+      {"personaje": "Sofía", "texto": "¿Auditoría de casa matriz? Pase, pase."}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] holding a network cable toward the laptop of [PESCADOR] on the meeting table",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Si lo manda la gerencia, no lo hago esperar. Tome, aquí está el cable."},
+      {"personaje": "Narrador", "texto": "Un cargo importante basta para que olvidemos las reglas."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] pulling the cable back to her chest, frowning at the unfamiliar laptop",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Un momento: es una laptop ajena y busca un punto libre con prisa. No entra a la red."}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] at the reception desk talking on the phone, [PESCADOR] waiting with crossed arms",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Los visitantes van al segmento de proveedores. TI, ¿pueden atender a un auditor?"},
+      {"personaje": "El Pescador", "texto": "Eh... mejor vuelvo otro día."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] alone in the meeting room smiling beside the empty wall network port",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "TI no tenía ninguna auditoría programada. ¡Qué tal susto!"},
+      {"personaje": "Narrador", "texto": "Ninguna laptop ajena entra a la red: segmento de proveedores y aviso a TI."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Un auditor que no conoces quiere conectar su laptop a un punto de red de la oficina. ¿Qué haces?",
+    "opciones": ["A) Le presto el cable, porque trae fotocheck de casa matriz", "B) Lo mando al segmento de proveedores y aviso a TI", "C) Lo dejo conectarse solo un rato mientras lo vigilo"],
+    "respuesta": "B"
+   }
+  }
+ },
+ {
+  "id": "H209",
+  "pedido": "Haz una historieta para banca empresa sobre archivos que de pronto dejan de abrir.",
+  "guion": {
+   "titulo": "El contrato que no abría",
+   "tema": "ransomware",
+   "regla_id": "R31",
+   "leccion": "Archivos que no abren o un pedido de pago son señal de rescate: desconecta el equipo de la red y avisa a seguridad.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] in a business suit waiting in a corporate banking lobby, a folder pressed against his chest",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Un empresario en apuros siempre consigue que lo ayuden."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at her corporate banking desk opening an email attachment as [PESCADOR] leans forward pleading",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "¿Me ayuda? Le mandé mi contrato y no me abre. ¡Hoy pierdo el crédito!"},
+      {"personaje": "Sofía", "texto": "Tranquilo, lo abro desde mi correo."}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] staring at grayed-out file icons on her monitor while [PESCADOR] holds out a USB stick",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿Qué pasa? Ahora tampoco abren mis archivos..."},
+      {"personaje": "El Pescador", "texto": "Tengo un reparador en este USB. ¡Por favor, ayúdeme a salvar mi contrato!"}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] narrowing her eyes at a dark pop-up with a padlock and a coin symbol",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Extensiones cambiadas y un aviso que pide pago. Esto no se arregla con su USB."}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] pulling the network cable out of her desktop tower at her corporate banking desk",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Saco el cable, apago el Wi-Fi y aviso a seguridad. Nada de reparadores ajenos."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] at her corporate banking desk with a relieved smile, the client chair now empty",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "El 'cliente' se fue apuradito y seguridad ya revisa el equipo."},
+      {"personaje": "Narrador", "texto": "Si tus archivos no abren o te piden rescate, desconecta y avisa a seguridad."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Tus archivos cambiaron de extensión y un aviso pide pago. ¿Qué haces?",
+    "opciones": ["A) Pruebo el reparador que me ofrecen", "B) Busco en internet cómo recuperarlos", "C) Desconecto el equipo de la red y aviso a seguridad"],
+    "respuesta": "C"
+   }
+  }
+ },
+ {
+  "id": "H219",
+  "pedido": "Prepara una historieta para el personal nuevo sobre un mensajero que llega a la agencia con una nota de rescate y pide ayuda.",
+  "guion": {
+   "titulo": "El mensajero del rescate",
+   "tema": "ransomware",
+   "regla_id": "R32",
+   "leccion": "Ante una nota de extorsión o un pedido de rescate, no respondas, no negocies ni pagues: escala el caso a seguridad, que lo lleva con las autoridades.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] outside a bank branch at dawn, tucking a sealed envelope into his jacket pocket",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Haré de mensajero asustado. Alguien nuevo no sabrá decirme que no."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at a new-employee desk with a welcome folder as [PESCADOR] places an envelope in front of her",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Ayúdeme, señorita: dicen que tienen datos del banco y debo volver con una respuesta."},
+      {"personaje": "Sofía", "texto": "¿Datos del banco? A ver, déjeme leer."}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] writing her phone number on a sticky note for [PESCADOR] across the desk",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Pobre señor... Tome mi número; veré cómo ayudarlo con el pago."},
+      {"personaje": "Narrador", "texto": "Querer ayudar es noble, pero aquí es justo la trampa."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] freezing with the pen in her hand, eyes wide at the open letter",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Pagar antes de las seis o publican los datos... ¡Esto es una extorsión!"}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] calling security on the desk phone as [PESCADOR] glances nervously at the exit",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "No le respondo nada más. Seguridad, un señor trae una nota de extorsión a mi módulo."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] in the branch hallway nodding calmly beside a security guard holding the sealed envelope",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Seguridad lo ve con las autoridades. Yo no negocio con nadie."},
+      {"personaje": "Narrador", "texto": "Ante un rescate no respondas, no negocies ni pagues: escala el caso a seguridad."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Alguien te pide ayuda para coordinar el pago de un rescate por datos del banco. ¿Qué haces?",
+    "opciones": ["A) Le doy mi número para ayudarlo a coordinar el pago", "B) No respondo y escalo el caso a seguridad", "C) Junto un pago pequeño para que se calme y se vaya"],
+    "respuesta": "B"
+   }
+  }
+ },
+ {
+  "id": "H220",
+  "pedido": "punto de red para un proveedor en apuros en banca empresa",
+  "guion": {
+   "titulo": "El parche del proveedor",
+   "tema": "red_interna",
+   "regla_id": "R34",
+   "leccion": "Las laptops de visitantes y proveedores nunca van a la red interna: usan su segmento asignado y siempre se avisa a TI.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] in a corporate building elevator, clutching a laptop bag with a worried face",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Cara de proveedor en problemas y un 'por favor'. Así me abren la red."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] in the corporate banking open office as [PESCADOR] peeks under desks searching for a network port",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "¡Ayúdeme! Si hoy no instalo el parche del sistema, mi jefe me despide."},
+      {"personaje": "Sofía", "texto": "Uy, qué presión. ¿Qué necesita?"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] crouching to plug a network cable into the laptop of [PESCADOR] on an empty desk",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Es una revisión rápida, ¿no? Conéctese en el punto de este escritorio vacío."},
+      {"personaje": "Narrador", "texto": "Su angustia parece real, y por eso funciona."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] freezing with the cable connector in her hand, frowning at the unknown laptop",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¡Alto! Una laptop que no es del banco y tanto apuro... Esto no va a nuestra red."}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] at a meeting room doorway gesturing toward a separate vendor network box, [PESCADOR] following reluctantly",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Los proveedores usan su segmento. Ya avisé a TI para que lo atienda ahí."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] back at her corporate banking desk smiling as an IT technician walks toward the meeting room",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "TI no esperaba ningún parche hoy. ¡Buena esa!"},
+      {"personaje": "Narrador", "texto": "Laptops de proveedores, solo en su segmento y nunca en la red interna. Avisa a TI."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Un proveedor angustiado te pide un punto de red libre para su laptop. ¿Qué haces?",
+    "opciones": ["A) Lo conecto al punto del escritorio vacío, es algo rápido", "B) Le presto mi propio cable de red", "C) Le indico su segmento asignado y aviso a TI"],
+    "respuesta": "C"
+   }
+  }
+ },
+ {
+  "id": "H234",
+  "pedido": "Oye, ¿me armas una historieta para los del back office sobre un WhatsApp que pide plata para no soltar los datos del banco? Que se sienta el apuro, porfa.",
+  "guion": {
+   "titulo": "Dos horas para pagar",
+   "tema": "ransomware",
+   "regla_id": "R32",
+   "leccion": "Con un extorsionador no se conversa ni se paga: no respondas y escala el caso a seguridad, que actúa con las autoridades.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] in a dim room typing on a phone, a countdown clock glowing on the laptop beside him",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Le escribo a back office: o pagan en dos horas o publico sus datos."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at her back office desk among stacked files, her phone buzzing with a new message",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿Un número desconocido me escribe al WhatsApp en pleno cierre?"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "close-up of [SOFIA] reading her phone with a tense face, a small clock icon on the screen",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Dice que tienen fichas de clientes y que pague antes de las doce..."},
+      {"personaje": "Narrador", "texto": "El reloj corriendo es la herramienta favorita del extorsionador."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "[SOFIA] at her back office desk frowning, laying her phone face down beside a pile of folders",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Plazo para pagar y amenaza de publicar datos: es extorsión. No le contesto."}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] in a glass meeting room showing her phone to a security officer",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Seguridad, me llegó esto. No respondí ni negocié nada."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] walking back to her back office desk with a calm smile, a coffee mug in hand",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Seguridad lo lleva con las autoridades. Yo sigo con mi cierre."},
+      {"personaje": "Narrador", "texto": "Ante una extorsión, no contestes ni pagues: escala el caso a seguridad."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Un WhatsApp te da dos horas para pagar o publicarán datos del banco. ¿Qué haces?",
+    "opciones": ["A) No contesto y lo escalo a seguridad", "B) Le pido más plazo para consultarlo con mi jefe", "C) Pago rápido para evitar el escándalo"],
+    "respuesta": "A"
+   }
+  }
+ },
+ {
+  "id": "H239",
+  "pedido": "Queremos una historieta para el equipo de back office. Un visitante llega con una demo novedosa y busca un punto de red libre para mostrarla. Que aprendan a indicarle el segmento para proveedores y a avisar a TI.",
+  "guion": {
+   "titulo": "La demo del punto libre",
+   "tema": "red_interna",
+   "regla_id": "R34",
+   "leccion": "Ninguna laptop de visitantes o proveedores se conecta a la red de {BANCO}: se usa su segmento asignado y se avisa a TI.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] in a building lobby polishing a sleek silver laptop covered in stickers",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Una demo que cuadra el cierre sola. Con esa curiosidad, me dan un punto de red."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at her back office desk looking up as [PESCADOR] opens the silver laptop beside her",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "¿Quieres ver cómo se cuadra todo el cierre en un minuto?"},
+      {"personaje": "Sofía", "texto": "¿En un minuto? A ver, cuéntame."}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] leaning closer to the silver laptop with a curious smile while [PESCADOR] unrolls a network cable",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Suena buenísimo... ¿Y necesitas conectarte para mostrarlo?"},
+      {"personaje": "El Pescador", "texto": "Solo a ese punto libre de la pared. Es una revisión rapidita."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] glancing from the free wall port to the stranger laptop, eyebrows raised",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Busca un punto libre y tiene prisa. Ninguna laptop ajena entra a nuestra red."}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] calling IT on her desk phone as [PESCADOR] closes the silver laptop",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Para demos está el segmento de proveedores. TI, ¿pueden atender a un visitante?"}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] beside the back office printer smiling, the wall network port still empty behind her",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "TI no lo tenía registrado... y se fue con su demo bajo el brazo."},
+      {"personaje": "Narrador", "texto": "Visitantes y proveedores, siempre en su segmento y nunca en la red. Avisa a TI."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Un visitante quiere conectar su laptop a la red para mostrarte una demo. ¿Qué haces?",
+    "opciones": ["A) Lo dejo conectarse al punto libre, si la demo es corta", "B) Lo derivo al segmento de proveedores y aviso a TI", "C) Le presto mi equipo para la demo"],
+    "respuesta": "B"
+   }
+  }
+ },
+ {
+  "id": "H240",
+  "pedido": "Oye, ¿me armas una historieta para la gente que recién entra? Que les llegue un WhatsApp que les promete un celular si ayudan a que el banco pague un rescate.",
+  "guion": {
+   "titulo": "El celular del rescate",
+   "tema": "ransomware",
+   "regla_id": "R32",
+   "leccion": "Aunque te ofrezcan un regalo, ante un pedido de rescate no respondas, no negocies ni pagues: escala el caso a seguridad.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] in a dark room lit by several phones, grinning at stolen files on his laptop",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Al novato le prometo un celular nuevo si convence al banco de pagar."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] in a training room with a welcome folder, her phone lighting up on the table",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿Un WhatsApp de un número raro en mi primera semana?"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "close-up of [SOFIA] reading her phone with wide eyes, a gift icon glowing on the screen",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Si logro que el banco pague el rescate, me regalan un celular de última generación..."},
+      {"personaje": "Narrador", "texto": "Un regalo tentador es otra forma de presión del extorsionador."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "[SOFIA] in the training room shaking her head, holding the phone away from her",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Plazo hasta medianoche y amenaza de publicar datos. ¡Ningún regalo, es extorsión!"}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] at the security office desk sliding her phone toward an officer",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "No respondí ni un emoji. Aquí está el chat para que lo escalen."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] in the training room laughing, her phone face down on the welcome folder",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿Un celular por ayudar a cobrar un rescate? ¡Ni en mi primera semana!"},
+      {"personaje": "Narrador", "texto": "No respondas, no negocies ni pagues: los rescates se escalan a seguridad."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Un WhatsApp te promete un celular si ayudas a que el banco pague un rescate. ¿Qué haces?",
+    "opciones": ["A) Respondo solo para saber más del celular que ofrecen", "B) Le paso el contacto de mi jefe para que lo negocie", "C) No respondo y escalo el chat a seguridad"],
+    "respuesta": "C"
+   }
+  }
+ },
+ {
+  "id": "H244",
+  "pedido": "IA gratuita recomendada por correo para resumir balances de clientes",
+  "guion": {
+   "titulo": "La IA que recomendó Raúl",
+   "tema": "ia_publica",
+   "regla_id": "R33",
+   "leccion": "No pegues datos de clientes ni información interna en herramientas de IA que {BANCO} no aprobó; usa solo las plataformas autorizadas.",
+   "personajes": ["Sofía"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "a laptop on a corporate banking desk receiving a friendly email with a robot icon, a coffee cup beside it",
+     "dialogos": [
+      {"personaje": "Narrador", "texto": "Un correo amistoso, como de un colega, recomienda una IA gratis para los informes."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at her corporate banking desk reading the email with a smile, client folders stacked beside her",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Es de Raúl, de la otra agencia: dice que esta IA le arma los informes en segundos."}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] hovering her cursor over an upload button on a colorful AI website",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Me pide subir los balances de mis clientes... ¿Raúl de verdad hace esto?"},
+      {"personaje": "Narrador", "texto": "Confiar en un colega puede hacer olvidar adónde viajan los datos."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] frowning at the unfamiliar AI website, a bright gift ribbon icon in the corner",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Herramienta gratuita, desconocida y quiere archivos con datos de clientes. No."}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] typing on her laptop with the bank's approved AI platform open, client names blurred in the document",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Uso la plataforma autorizada del banco, y con los datos anonimizados."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] handing a finished report to a client across her corporate banking desk, both smiling",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Informe listo sin regalar los balances de nadie. Y ya le avisé a Raúl."},
+      {"personaje": "Narrador", "texto": "Datos de clientes, solo en las herramientas de IA aprobadas por {BANCO}."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Un colega te recomienda una IA gratis para resumir balances de clientes. ¿Qué haces?",
+    "opciones": ["A) Subo los balances, si él la usa", "B) Uso la plataforma autorizada con datos anonimizados", "C) Pego solo los balances más pequeños"],
+    "respuesta": "B"
+   }
+  }
+ },
+ {
+  "id": "H245",
+  "pedido": "Oye, ¿me haces una historieta para los de banca empresa? Que un consultor llegue con carta de gerencia queriendo enchufar su laptop a la red, ¿ya?",
+  "guion": {
+   "titulo": "Carta de gerencia, red cerrada",
+   "tema": "red_interna",
+   "regla_id": "R34",
+   "leccion": "Ni con una carta de gerencia: la laptop de un visitante no va a la red de {BANCO}; se le indica el segmento para proveedores y se avisa a TI.",
+   "personajes": ["Sofía"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "an unfamiliar laptop and a stamped letter on a corporate meeting table, a free network port on the wall",
+     "dialogos": [
+      {"personaje": "Narrador", "texto": "Un consultor deja su laptop y una carta 'de gerencia': quiere entrar a la red ya."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] entering the corporate meeting room, looking surprised at the unfamiliar laptop on the table",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿El consultor quiere que lo conecte a nuestra red antes de su reunión?"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] picking up the stamped letter from the meeting table with a doubtful look",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "La carta suena muy oficial... pero nadie de TI me avisó de esto."},
+      {"personaje": "Narrador", "texto": "Un sello y un cargo importante empujan a saltarse las reglas."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] eyeing the free wall port and the stranger laptop side by side",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Laptop ajena, punto libre y tanto apuro por conectarse. No entra a nuestra red."}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] at the corporate banking reception calling IT on the desk phone",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "TI, hay un consultor externo. Lo derivo al segmento de proveedores, ¿lo atienden?"}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] smiling in the meeting room doorway as an IT technician sets up a small separate router",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "El consultor tendrá su red aparte, y la nuestra sigue cerrada."},
+      {"personaje": "Narrador", "texto": "Ni con carta de gerencia: laptops ajenas al segmento de proveedores y aviso a TI."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Un consultor trae una carta de gerencia y quiere conectar su laptop a la red. ¿Qué haces?",
+    "opciones": ["A) Le indico el segmento de proveedores y aviso a TI", "B) Lo conecto porque trae carta", "C) Le doy la clave del Wi-Fi interno"],
+    "respuesta": "A"
+   }
+  }
+ },
+ {
+  "id": "H246",
+  "pedido": "Hola, ¿me haces una historieta chévere para la gente de back office? De un correo misterioso que dice tener datos del banco y pide un rescate.",
+  "guion": {
+   "titulo": "La muestra misteriosa",
+   "tema": "ransomware",
+   "regla_id": "R32",
+   "leccion": "Si un correo amenaza con publicar datos del banco a cambio de un pago, no respondas ni negocies: escala el caso a seguridad.",
+   "personajes": ["Sofía"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "an email with a mysterious envelope icon and a padlock arriving in an inbox on a back office monitor",
+     "dialogos": [
+      {"personaje": "Narrador", "texto": "Un correo misterioso llega a back office con 'una muestra' de datos adjunta."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at her back office desk raising an eyebrow at her monitor, a stack of vouchers beside her",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿'Mira lo que tenemos de tu área'? ¿Qué será?"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] moving her mouse toward the attachment with a curious face, leaning toward the screen",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Me pica la curiosidad... ¿Y si les contesto para ver qué tienen?"},
+      {"personaje": "Narrador", "texto": "La curiosidad es la puerta que el extorsionador quiere que abras."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] pulling her hand back from the mouse, reading the email with a serious face",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Pagar antes del viernes o publican datos del banco. ¡Es una extorsión!"}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] at her back office desk clicking the report button, the suspicious email still unopened",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "No respondo ni abro la muestra. Lo escalo a seguridad tal cual llegó."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] in the back office break room smiling with a cup of tea",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Seguridad ya lo lleva con las autoridades. ¡Curiosidad bajo control!"},
+      {"personaje": "Narrador", "texto": "Ante una extorsión, no respondas, no negocies ni pagues: escala a seguridad."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Un correo dice tener datos del banco y pide pagar antes del viernes. ¿Qué haces?",
+    "opciones": ["A) Respondo para ver qué datos tienen", "B) Abro la muestra adjunta para confirmar", "C) No respondo y lo escalo a seguridad"],
+    "respuesta": "C"
+   }
+  }
+ },
+ {
+  "id": "H247",
+  "pedido": "Necesito una historieta sobre un correo de extorsión que trae una 'lista filtrada' de clientes y despierta la curiosidad del personal nuevo.",
+  "guion": {
+   "titulo": "La lista filtrada",
+   "tema": "ransomware",
+   "regla_id": "R32",
+   "leccion": "Ante una extorsión, responder ya es negociar: no contestes ni pagues y escala el caso a seguridad, que actúa con las autoridades.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] in a basement hideout attaching a file to an email, a fishing hook keychain on the desk",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Una 'lista filtrada' de clientes como anzuelo. Que me respondan y negociamos."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at a new-hire workstation with a welcome mug, an email with a paperclip icon popping up",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿Una lista filtrada de clientes del banco? ¿Será verdad?"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] typing a reply on her keyboard with a curious, eager face",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Les escribo '¿qué datos tienen?', solo para saber si es cierto..."},
+      {"personaje": "Narrador", "texto": "Responder ya es abrir la negociación que busca el extorsionador."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] freezing over the keyboard, eyes on a ticking clock image in the email",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Me dan 48 horas para pagar o publican la lista. ¡Borro mi respuesta!"}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] clicking the report button on her work computer, the unsent reply deleted",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "No negocio ni pago nada. Escalo el caso a seguridad, que sabe qué hacer."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] at her new-hire workstation giving a confident nod, the welcome mug beside her keyboard",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Mi curiosidad casi les abre la puerta. ¡Lección aprendida!"},
+      {"personaje": "Narrador", "texto": "Con un extorsionador no se conversa: ni respuestas ni pagos, se escala a seguridad."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Un correo con una 'lista filtrada' exige pago en 48 horas. ¿Qué haces?",
+    "opciones": ["A) No contesto y escalo el caso a seguridad", "B) Respondo solo para saber si la lista es verdadera", "C) Pido un descuento para pagar menos y cerrar el tema"],
+    "respuesta": "A"
+   }
+  }
+ },
+ {
+  "id": "H248",
+  "pedido": "Haz una historieta para practicantes sobre un adjunto curioso que bloquea los archivos.",
+  "guion": {
+   "titulo": "El video secreto del aniversario",
+   "tema": "ransomware",
+   "regla_id": "R31",
+   "leccion": "Ante una pantalla de rescate, desconecta el cable y el Wi-Fi del equipo y avisa a seguridad sin tocar nada más.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] in a cluttered dark room attaching a video file icon to an email on his laptop",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "'Video secreto del aniversario'. Ningún practicante resiste abrirlo."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at a shared intern table opening an email attachment on her laptop, empty chairs around her",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿Un video secreto del aniversario? A ver qué sale..."}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] at the shared intern table staring as file icons on her laptop turn into blank sheets",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "No abre nada... ¿Reinicio y bajo un programa para recuperarlos?"},
+      {"personaje": "Narrador", "texto": "Querer arreglarlo sola puede empeorarlo todo."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] frowning at a dark window with a padlock and a coin symbol covering her laptop screen",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Mis archivos tienen otra extensión y me exigen pagar para abrirlos. ¡Es un rescate!"}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] switching off the wireless on her laptop, the unplugged network cable lying on the table",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Cable fuera y Wi-Fi apagado. Ahora aviso a seguridad sin tocar nada más."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] at the shared intern table on the phone with a relieved face",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Seguridad ya viene. No reinicié ni probé nada por mi cuenta."},
+      {"personaje": "Narrador", "texto": "¿Archivos bloqueados o pedido de rescate? Desconecta el equipo y avisa a seguridad."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Tras abrir un adjunto, tus archivos no abren y aparece un pedido de pago. ¿Qué haces?",
+    "opciones": ["A) Reinicio y bajo un programa para recuperarlos", "B) Desconecto cable y Wi-Fi y aviso a seguridad", "C) Pago, porque es poco dinero"],
+    "respuesta": "B"
+   }
+  }
+ },
+ {
+  "id": "H253",
+  "pedido": "Prepara una historieta para el equipo de back office. Desde una web que parece la de siempre bajan una plantilla y luego los archivos dejan de abrir. Que aprendan a desconectar el equipo y avisar a seguridad sin tratar de arreglarlo.",
+  "guion": {
+   "titulo": "La plantilla de siempre",
+   "tema": "ransomware",
+   "regla_id": "R31",
+   "leccion": "Si tu equipo muestra archivos bloqueados o un aviso de rescate, desconéctalo de la red y avisa a seguridad; no intentes repararlo por tu cuenta.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] at a laptop in a dim room, copying the look of a familiar template website",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Copio la web de plantillas que usa back office. Confiarán como siempre."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at her back office desk downloading a spreadsheet template from a familiar-looking website",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "La web de plantillas de siempre. Bajo la de conciliación y listo."}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] at her back office desk squinting at her monitor as folder icons turn gray",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿Por qué no abren mis conciliaciones? Ayer funcionaban..."},
+      {"personaje": "Narrador", "texto": "Confiar en la web de siempre hizo que nadie revisara la descarga."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] gasping at a red padlock window with a countdown on her monitor",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Todas terminan en una extensión rara y piden dinero para devolverlas. ¡Ransomware!"}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] unplugging the network cable from the back of her desktop tower",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Desconecto cable y Wi-Fi, y aviso a seguridad. No intento arreglarlo yo."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] standing beside her dark monitor with a calm face as a security officer arrives",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Seguridad lo aisló a tiempo: el resto del back office está a salvo."},
+      {"personaje": "Narrador", "texto": "Si tu equipo pide rescate, desconéctalo de la red y avisa a seguridad sin repararlo tú."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Bajaste una plantilla y ahora tus archivos piden rescate. ¿Qué haces primero?",
+    "opciones": ["A) Intento recuperar los archivos por mi cuenta antes de avisar", "B) Sigo trabajando en otra carpeta", "C) Saco el equipo de la red y aviso a seguridad"],
+    "respuesta": "C"
+   }
+  }
+ },
+ {
+  "id": "H254",
+  "pedido": "laptop de un técnico apurado en la sala de directorio",
+  "guion": {
+   "titulo": "Cinco minutos antes del directorio",
+   "tema": "red_interna",
+   "regla_id": "R34",
+   "leccion": "Por más prisa que haya, ninguna laptop ajena se conecta a la red de {BANCO}: segmento para proveedores y aviso a TI.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] hurrying through a corporate lobby with a laptop under his arm",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Directorio en cinco minutos. Con tanta prisa, nadie revisará mi laptop."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] in a boardroom arranging chairs as [PESCADOR] rushes in pointing at the wall network port",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "¡Soy del proveedor de videoconferencia! Si no conecto ya, se cae el directorio."},
+      {"personaje": "Sofía", "texto": "¿Ya? ¡Faltan cinco minutos!"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] plugging the boardroom network cable into the laptop of [PESCADOR] with a rushed face",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Rápido, conéctese aquí, que el gerente ya está subiendo..."},
+      {"personaje": "Narrador", "texto": "La prisa hace olvidar de quién es esa laptop."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] yanking the cable back out, frowning at the unknown laptop",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¡Un segundo! Laptop ajena y una 'revisión rápida' con tanto apuro. No va a la red."}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] in the boardroom doorway calling IT on her mobile, [PESCADOR] packing his laptop",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "TI, un técnico externo necesita red. Lo mando al segmento de proveedores."},
+      {"personaje": "El Pescador", "texto": "Uy... mejor vuelvo después."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] smiling at the back of the full boardroom as the meeting begins",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "La videoconferencia funcionó sin él. ¡Nunca hizo falta su laptop!"},
+      {"personaje": "Narrador", "texto": "Laptops de visitantes, solo en el segmento de proveedores. Y siempre avisa a TI."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Un técnico apurado quiere conectar su laptop en la sala de directorio. ¿Qué haces?",
+    "opciones": ["A) Lo conecto ya para no atrasar la reunión", "B) Lo mando al segmento de proveedores y aviso a TI", "C) Lo dejo conectar si promete desconectarse al terminar"],
+    "respuesta": "B"
+   }
+  }
+ },
+ {
+  "id": "H257",
+  "pedido": "transcripciones de llamadas de clientes en un chatbot gratuito de internet",
+  "guion": {
+   "titulo": "Llamadas en la IA famosa",
+   "tema": "ia_publica",
+   "regla_id": "R33",
+   "leccion": "Usa solo la plataforma de IA autorizada por {BANCO} o trabaja con datos anonimizados; nunca subas datos de clientes a herramientas desconocidas.",
+   "personajes": ["Sofía"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "a colorful AI chatbot website glowing on a call center monitor, a headset resting beside the keyboard",
+     "dialogos": [
+      {"personaje": "Narrador", "texto": "Una IA gratuita con miles de 'reseñas' promete resumir llamadas al instante."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at her call center cubicle wearing a headset, browsing the chatbot website with a hopeful look",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Todos hablan de esta IA. Si resume mis llamadas, termino antes el reporte."}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] at her call center cubicle pausing over an open transcript file with a thoughtful look",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Podría subir las transcripciones de hoy... pero ¿adónde irían a parar?"},
+      {"personaje": "Narrador", "texto": "Que una herramienta sea famosa no la hace segura para datos de clientes."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] frowning at a transcript full of customer details beside the chatbot window",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Nombres, DNI y cuentas, en una IA gratuita que el banco no aprobó. ¡No!"}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] opening the bank's approved assistant from the corporate intranet on her monitor",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Uso el asistente autorizado del banco y quito los datos personales antes."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] in her call center cubicle taking a new call with a relaxed smile",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Reporte listo y los datos de mis clientes, bien guardados."},
+      {"personaje": "Narrador", "texto": "Ninguna IA no aprobada recibe datos de clientes: usa la plataforma autorizada."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Quieres resumir transcripciones de llamadas con una IA gratuita muy famosa. ¿Qué haces?",
+    "opciones": ["A) Uso la plataforma autorizada y quito los datos personales", "B) Las subo, porque la usa todo el mundo", "C) Subo solo las llamadas de hoy"],
+    "respuesta": "A"
+   }
+  }
+ },
+ {
+  "id": "H261",
+  "pedido": "Quiero una historieta para banca empresa sobre una web de IA que, supuestamente por orden de gerencia, pide subir los estados financieros de los clientes.",
+  "guion": {
+   "titulo": "El analizador con sello",
+   "tema": "ia_publica",
+   "regla_id": "R33",
+   "leccion": "No subas datos de clientes a una IA que {BANCO} no aprobó, aunque parezca una orden de gerencia: usa solo la plataforma autorizada.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] in a dark room building a sleek AI website on his laptop, a fake executive seal glowing on screen",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Le pongo el sello de gerencia a mi 'IA'. Nadie discute una orden de arriba."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at her corporate banking desk, a pop-up with an executive seal and a robot icon on her monitor",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿Gerencia pide subir la cartera de clientes a este analizador nuevo?"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] at her corporate banking desk holding a client folder, looking unsure at her monitor",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Si lo pide gerencia, estará aprobado... aunque nunca oí de esta web."},
+      {"personaje": "Narrador", "texto": "Un sello de gerencia no vuelve segura una web desconocida."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] narrowing her eyes at an upload box and an odd web address in the browser",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Una IA que no conozco pidiendo archivos con datos de clientes. No es la nuestra."}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] opening the approved bank AI platform from the corporate intranet, the strange website closed",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Cierro esa web. El análisis lo hago en la plataforma autorizada del banco."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] in a corporate meeting room presenting a chart to a smiling manager",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Gerencia nunca pidió esa web. La reporté y seguí con lo aprobado."},
+      {"personaje": "Narrador", "texto": "Ni por orden de arriba: datos de clientes solo en la IA aprobada por {BANCO}."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Una web de IA con sello de gerencia pide subir la cartera de clientes. ¿Qué haces?",
+    "opciones": ["A) La subo, porque si lo pide gerencia ya estará aprobada", "B) Subo solo los clientes más grandes, que son los urgentes", "C) Uso solo la plataforma de IA autorizada"],
+    "respuesta": "C"
+   }
+  }
+ },
+ {
+  "id": "H266",
+  "pedido": "Haz una historieta para el personal nuevo sobre un correo que los asusta con su periodo de prueba para que suban datos de clientes a una IA externa.",
+  "guion": {
+   "titulo": "El periodo de prueba",
+   "tema": "ia_publica",
+   "regla_id": "R33",
+   "leccion": "Aunque te presionen, no subas datos de clientes a una IA que {BANCO} no aprobó: usa la plataforma autorizada o datos anonimizados.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] in a dim room typing an email on his laptop, a stack of stolen client folders beside him",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Al nuevo le digo que su contrato depende del informe. El miedo sube los archivos."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at a new-hire desk with a welcome folder, a red warning icon on her laptop screen",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿Si no subo mi cartera a esta IA hoy, no paso el periodo de prueba?"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] at the new-hire desk biting her lip, her cursor resting over an upload button",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "No quiero perder el puesto en mi primer mes... ¿Lo subo de una vez?"},
+      {"personaje": "Narrador", "texto": "El miedo a perder el trabajo es la carnada de este correo."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] squinting at an unknown AI website beside a file full of client records",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Una IA gratuita que nadie me presentó y pide datos de clientes. ¡No lo subo!"}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] in a hallway holding her laptop open toward her supervisor",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Mi jefa confirma: el informe va en la plataforma autorizada y anonimizado."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] back at the new-hire desk smiling, the welcome folder closed beside her laptop",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Mi contrato sigue firme y los datos de mis clientes, protegidos."},
+      {"personaje": "Narrador", "texto": "Aunque te asusten, no subas datos de clientes a una IA que {BANCO} no aprobó."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Un correo amenaza tu periodo de prueba si no subes tu cartera a una IA externa. ¿Qué haces?",
+    "opciones": ["A) No la subo y uso la plataforma autorizada", "B) La subo hoy para no arriesgar mi periodo de prueba", "C) Subo solo la mitad de la cartera para cumplir a medias"],
+    "respuesta": "A"
+   }
+  }
+ },
+ {
+  "id": "H268",
+  "pedido": "Necesito una historieta para los ejecutivos de banca empresa. Un técnico conocido aparece justo cuando la pantalla pide un rescate y se ofrece a arreglarlo con la clave del usuario. Que aprendan a desconectar el equipo y avisar a seguridad.",
+  "guion": {
+   "titulo": "El técnico de siempre",
+   "tema": "ransomware",
+   "regla_id": "R31",
+   "leccion": "Ante archivos bloqueados o una pantalla de rescate, desconecta el cable y el Wi-Fi y avisa a seguridad; nadie lo arregla por su cuenta.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] in a technician vest at a corporate building entrance, waving hello to the doorman",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Saludo a todos cada semana. Para ellos ya soy 'el técnico de siempre'."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at her corporate banking desk staring at a black screen with a padlock as [PESCADOR] leans in smiling",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¡Mi pantalla se puso negra con un candado!"},
+      {"personaje": "El Pescador", "texto": "Tranquila, amiga, ese virus lo conozco. Pásame tu usuario y clave, y lo arreglo."}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] hesitating at her corporate banking desk, one hand resting on the keyboard",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Es el técnico de siempre... Aunque, ¿por qué apareció justo ahora?"},
+      {"personaje": "Narrador", "texto": "Una cara conocida es el mejor disfraz para que bajemos la guardia."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] studying file icons with strange endings and a message with a coin symbol",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Archivos con extensión rara y un pedido de pago. Esto no lo arregla nadie a la carrera."}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] pulling the network cable from the wall socket beside her desk while [PESCADOR] steps back",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Seguridad, tengo un rescate en pantalla. Ya desconecté cable y Wi-Fi; no toco nada."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] at her corporate banking desk with arms crossed, smiling next to her dark monitor",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "El 'técnico de siempre' no figuraba en ninguna orden de trabajo."},
+      {"personaje": "Narrador", "texto": "Ante archivos bloqueados o un rescate, desconecta el equipo y avisa a seguridad."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Tu pantalla pide un rescate y un técnico conocido te pide tu clave para arreglarlo. ¿Qué haces?",
+    "opciones": ["A) Le doy mi clave porque lo conozco", "B) Desconecto el equipo de la red y aviso a seguridad", "C) Reinicio para que él lo revise mejor"],
+    "respuesta": "B"
+   }
+  }
+ },
+ {
+  "id": "H275",
+  "pedido": "Haz una historieta sobre subir planillas de clientes a una IA externa por miedo a no llegar al cierre.",
+  "guion": {
+   "titulo": "El cierre de medianoche",
+   "tema": "ia_publica",
+   "regla_id": "R33",
+   "leccion": "Usa solo la IA aprobada por {BANCO} y, si puedes, con datos anonimizados; nunca pegues datos de clientes en herramientas externas.",
+   "personajes": ["Sofía"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "an email with a red alarm icon glowing on a back office monitor at night, a wall clock near midnight",
+     "dialogos": [
+      {"personaje": "Narrador", "texto": "Cierre de mes, casi medianoche, y llega un correo alarmante con una IA 'salvadora'."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at her back office desk surrounded by spreadsheets, reading the alarming email with a pale face",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿Si no cuadro hoy, me reportan por incumplimiento? ¡Y esta IA lo cuadra sola!"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] dragging a client spreadsheet into the upload box of an unknown AI website",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "No llego sin ayuda. Subo la planilla completa y que la IA haga el resto..."},
+      {"personaje": "Narrador", "texto": "El miedo al reporte empuja a saltarse las reglas en un clic."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] letting go of the mouse just before the upload, eyes on client names in the file",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¡Espera! Una IA gratuita y desconocida, y mi planilla lleva datos de clientes."}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] at her back office desk replacing client names with codes in her spreadsheet",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Anonimizo los datos y trabajo en la plataforma autorizada del banco."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] stretching happily at her back office desk as the wall clock strikes midnight",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Cierre cuadrado a tiempo y ningún dato de cliente regalado."},
+      {"personaje": "Narrador", "texto": "Ni con miedo al cierre: datos de clientes solo en la IA aprobada por {BANCO}."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Por miedo a no llegar al cierre, quieres subir una planilla de clientes a una IA gratis. ¿Qué haces?",
+    "opciones": ["A) La subo solo esta vez, porque el cierre no espera", "B) Anonimizo los datos y uso la IA autorizada", "C) La subo desde mi celular personal para no usar el del banco"],
+    "respuesta": "B"
+   }
+  }
+ },
+ {
+  "id": "H279",
+  "pedido": "pantallas de rescate después de un adjunto misterioso",
+  "guion": {
+   "titulo": "El organigrama filtrado",
+   "tema": "ransomware",
+   "regla_id": "R31",
+   "leccion": "Si los archivos no abren o aparece un pedido de rescate, desconecta el equipo de la red y avisa a seguridad sin tocar nada más.",
+   "personajes": ["Sofía"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "an email with a mysterious envelope icon landing in many inboxes across an open-plan bank office",
+     "dialogos": [
+      {"personaje": "Narrador", "texto": "Un adjunto con 'el nuevo organigrama filtrado' llega a todo el personal."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at her open-plan office desk double-clicking an attachment with an eager face",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¿Organigrama filtrado? ¡Quiero ver quién asciende!"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] tilting her head as document icons on her monitor turn into blank white pages",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "No se abrió nada... y ahora tampoco abren mis presentaciones. ¿Qué pasó?"},
+      {"personaje": "Narrador", "texto": "La curiosidad abrió el adjunto; lo que hagas ahora es lo que cuenta."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] with a hand over her mouth, a ransom window with a skull glowing on her monitor",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Mis presentaciones cambiaron de extensión y me cobran por recuperarlas. ¡Es un rescate!"}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] under her desk pulling the network cable out of the wall socket",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Primero, fuera el cable y el Wi-Fi. Luego, aviso a seguridad. Y no toco nada más."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] at her open-plan office desk calmly talking with a security technician beside her dark monitor",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Seguridad lo aisló y alertó a todos antes de que más gente lo abriera."},
+      {"personaje": "Narrador", "texto": "Pantalla de rescate: cable y Wi-Fi fuera, aviso a seguridad y nada de arreglos propios."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Abriste un adjunto y ahora una ventana exige pago por tus archivos. ¿Qué haces?",
+    "opciones": ["A) Desconecto cable y Wi-Fi y aviso a seguridad", "B) Pruebo abrir los archivos uno por uno", "C) Reenvío el adjunto a TI para que revise qué tiene"],
+    "respuesta": "A"
+   }
+  }
+ },
+ {
+  "id": "H280",
+  "pedido": "Oye, ¿me armas una historieta para los gerentes de agencia? Que llegue un supuesto técnico asustando con que la red se cae si no conecta su laptop, ¿ya?",
+  "guion": {
+   "titulo": "La falla que no existía",
+   "tema": "red_interna",
+   "regla_id": "R34",
+   "leccion": "Por más miedo que den, ningún proveedor ni visitante conecta su laptop a la red de {BANCO}: se usa su segmento y se avisa a TI.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] outside a bank branch at opening time, adjusting a fake technician badge on his chest",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Si les digo que la agencia se queda sin sistema, me abren cualquier puerta."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] in the branch manager's office as [PESCADOR] bursts in carrying a laptop",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "¡Falla grave! Si no conecto mi laptop ahora, la agencia se queda sin sistema."},
+      {"personaje": "Sofía", "texto": "¿Sin sistema? ¡Hoy es día de pago!"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] in the branch manager's office glancing nervously at the client line through the glass wall",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Si se cae todo, me van a culpar... Pero nadie de TI me avisó de ninguna falla."},
+      {"personaje": "El Pescador", "texto": "¿Dónde hay un punto de red libre? ¡Rápido, que no hay tiempo!"}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] watching [PESCADOR] crouch toward a free network port under the desk",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Busca un punto libre con mucha prisa y trae su propia laptop. No, señor."}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] stepping between [PESCADOR] and the network port, a phone at her ear",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Use el segmento de proveedores. TI, aquí hay un técnico que quiere conectarse."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] at the branch entrance smiling at arriving clients, [PESCADOR] walking away down the street",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "TI no envió a nadie y el sistema nunca falló."},
+      {"personaje": "Narrador", "texto": "Ni con sustos: ninguna laptop ajena va a la red. Segmento de proveedores y aviso a TI."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Un técnico te asusta con una falla y quiere conectar su laptop a la red de la agencia. ¿Qué haces?",
+    "opciones": ["A) Lo conecto rápido para evitar la caída", "B) Le presto el punto de red de mi oficina mientras llega TI", "C) Le indico el segmento de proveedores y aviso a TI"],
+    "respuesta": "C"
+   }
+  }
+ },
+ {
+  "id": "H282",
+  "pedido": "Queremos una historieta para todo el personal. Un desconocido llega a la agencia diciendo que tiene datos del banco y ofrece una comisión a quien lo ayude a cobrar el rescate. Que se vea que no se negocia y que se escala a seguridad.",
+  "guion": {
+   "titulo": "La comisión del rescate",
+   "tema": "ransomware",
+   "regla_id": "R32",
+   "leccion": "Nunca respondas, negocies ni pagues un rescate, aunque te ofrezcan una comisión: escala el caso a seguridad, que lo lleva con las autoridades.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] in a cafe across from a bank branch, shuffling business cards with a sly grin",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Una comisión jugosa y alguien de adentro me ayudará a cobrar el rescate."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] at the branch information desk as [PESCADOR] slides a business card toward her",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Si el banco paga antes del viernes, no publicamos sus datos y te llevas el 10 %."},
+      {"personaje": "Sofía", "texto": "¿El diez por ciento? ¿De qué me habla?"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] at the information desk picking up the business card with an interested look",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Con esa comisión pago mi depa... A ver, ¿cuánto piden ustedes?"},
+      {"personaje": "Narrador", "texto": "El premio fácil hace que una extorsión parezca un negocio."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] dropping the business card, her face turning serious",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Plazo hasta el viernes y amenaza de publicar datos. ¡Es extorsión, no un negocio!"}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] pressing the security alert button under the counter as [PESCADOR] hurries out",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "No le respondo ni negocio nada. Seguridad, un hombre vino a cobrar un rescate."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] in the branch back office handing the business card to a security officer",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Seguridad lo lleva con las autoridades. ¡Mi comisión es dormir tranquila!"},
+      {"personaje": "Narrador", "texto": "Ante un pedido de rescate, no respondas, no negocies ni pagues: avisa a seguridad."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Un desconocido te ofrece una comisión si ayudas a que el banco pague un rescate. ¿Qué haces?",
+    "opciones": ["A) No respondo y escalo el caso a seguridad", "B) Acepto y negocio el monto", "C) Pido la comisión por adelantado"],
+    "respuesta": "A"
+   }
+  }
+ },
+ {
+  "id": "H295",
+  "pedido": "Habla, ¿me haces una historieta para los chicos nuevos sobre una web de IA que 'todos usan' y donde casi pegan datos de clientes?",
+  "guion": {
+   "titulo": "La IA del robot amigable",
+   "tema": "ia_publica",
+   "regla_id": "R33",
+   "leccion": "No pegues datos de clientes ni información interna en herramientas de IA no aprobadas por {BANCO}, por más confiables que parezcan.",
+   "personajes": ["Sofía", "El Pescador"],
+   "vinetas": [
+    {
+     "n": 1,
+     "escena": "[PESCADOR] in a dark room smiling at his laptop, a friendly robot mascot website on the screen",
+     "dialogos": [
+      {"personaje": "El Pescador", "texto": "Mi IA 'para asesores' tiene carita amigable. Los nuevos pegarán todo con confianza."}
+     ]
+    },
+    {
+     "n": 2,
+     "escena": "[SOFIA] in a training room at a laptop, the friendly robot website open beside a client list",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Dicen que todo el banco usa esta IA para redactar. ¡Qué práctico!"}
+     ]
+    },
+    {
+     "n": 3,
+     "escena": "[SOFIA] pasting a block of client data into the chatbox of the robot website",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Pego la lista de mis clientes y que me arme los correos de bienvenida..."},
+      {"personaje": "Narrador", "texto": "Confiar en lo que 'todos usan' hace que nadie pregunte si está aprobado."}
+     ]
+    },
+    {
+     "n": 4,
+     "escena": "close-up of [SOFIA] pushing the laptop lid halfway down with a shocked face",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "¡Alto! Es una IA gratis que no conozco y le estaba dando datos de clientes."}
+     ]
+    },
+    {
+     "n": 5,
+     "escena": "[SOFIA] at the training room laptop working in the bank's approved AI tool, client names blurred",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Borro lo pegado y uso la plataforma autorizada, con los nombres anonimizados."}
+     ]
+    },
+    {
+     "n": 6,
+     "escena": "[SOFIA] in the training room giving a thumbs up to a fellow new hire across the table",
+     "dialogos": [
+      {"personaje": "Sofía", "texto": "Ya le avisé a mi grupo: esa web no está aprobada por el banco."},
+      {"personaje": "Narrador", "texto": "Solo IA aprobada por {BANCO}: ningún dato de cliente en herramientas desconocidas."}
+     ]
+    }
+   ],
+   "pregunta": {
+    "texto": "Una web de IA que 'todos usan' te ofrece redactar con tu lista de clientes. ¿Qué haces?",
+    "opciones": ["A) Pego la lista, porque si todos la usan será segura", "B) Pego solo los nombres y teléfonos de mis clientes", "C) Uso la IA autorizada con nombres anonimizados"],
+    "respuesta": "C"
+   }
+  }
+ }
+]

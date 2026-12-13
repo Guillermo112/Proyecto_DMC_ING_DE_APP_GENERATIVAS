@@ -10,7 +10,16 @@ Un pipeline que recibe un pedido en lenguaje libre, por ejemplo *"haz una histor
 
 ![Diagrama de arquitectura](docs/arquitectura.svg)
 
-## Contenido del repositorio
+## Versiones
+
+| Versión | Carpeta | Qué cambia |
+|---|---|---|
+| **v3 (más reciente)** | [`ejecucion_modal_v3/`](ejecucion_modal_v3/README.md) | Personajes del kit visual de Banco Nova (Sofía y El Pescador) con una LoRA cada uno, estilo del kit asegurado con un IP-Adapter, 296 guiones y 46 reglas. |
+| v2 | [`ejecucion_modal/`](ejecucion_modal/README.md) | Protagonista Ana generada con SDXL, 200 guiones y 30 reglas. Lo que sigue en este README describe la v2. |
+
+Las dos carpetas se ejecutan igual en Modal: `cd` a la carpeta y `modal run --detach modal_app.py --prueba`. Cada una tiene su propio README con instrucciones y resultados esperados.
+
+## Contenido del repositorio (v2)
 
 | Ruta | Contenido |
 |---|---|

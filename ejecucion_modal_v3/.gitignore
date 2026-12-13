@@ -1,0 +1,11 @@
+# Salidas del notebook: adaptadores, imágenes generadas y métricas (se regeneran al ejecutar)
+salidas/
+salidas_prueba/
+
+# Archivos temporales de Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Resultados descargados de Modal
+resultados_modal/

@@ -4,7 +4,8 @@ Uso (desde la carpeta ejecucion_modal/; ver README.md):
     modal run --detach modal_app.py --prueba      # recorrido rápido (~25-40 min) para detectar errores
     modal run --detach modal_app.py               # corrida completa (~3 h)
 
-Con --detach la corrida sigue en Modal aunque se cierre la terminal o la laptop.
+--detach es obligatorio: el comando lanza la corrida y termina en segundos; la corrida
+sigue en Modal aunque se cierre la terminal o la laptop.
 Ver el avance:      modal app logs historietas-ciberseguridad
 Bajar resultados:   modal volume get historietas-salidas proyecto ./resultados_modal
 
@@ -91,6 +92,9 @@ def ejecutar_notebook(prueba: bool) -> str:
 
 @app.local_entrypoint()
 def main(prueba: bool = False):
-    ruta = ejecutar_notebook.remote(prueba)
-    print(f"\nListo. Notebook ejecutado: {ruta}")
+    # spawn lanza la corrida y vuelve enseguida: con --detach sigue en Modal aunque se cierre
+    # la terminal. Antes se esperaba el resultado, y al cerrar la terminal la corrida se interrumpía.
+    llamada = ejecutar_notebook.spawn(prueba)
+    print(f"\nCorrida lanzada en Modal (llamada {llamada.object_id}). Ya se puede cerrar la terminal.")
+    print("Ver el avance:    modal app logs historietas-ciberseguridad")
     print("Bajar resultados: modal volume get historietas-salidas proyecto ./resultados_modal")
