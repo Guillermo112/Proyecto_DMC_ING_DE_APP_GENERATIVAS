@@ -1,0 +1,2291 @@
+[
+  {
+    "id": "H126",
+    "pedido": "Oye, ¿me armas una historieta para los gerentes de agencia? Algo de un supuesto regional que pide la base de clientes por WhatsApp.",
+    "guion": {
+      "titulo": "El regional del correo personal",
+      "tema": "datos_clientes",
+      "regla_id": "R22",
+      "leccion": "Nunca envíes datos de clientes a correos personales, chats o servicios externos; usa solo los canales corporativos.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a dim room typing on a phone, a profile photo of an executive in a suit on its screen",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Si escribo como el gerente regional, nadie me dirá que no."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] in her glass-walled agency manager office, reading a chat on her phone with raised eyebrows",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Soy el regional. Mándame la base de clientes a mi correo personal, ya."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "¿El regional, escribiéndome por WhatsApp?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] in her glass-walled office opening the client database on her laptop, the phone in her other hand",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Es mi jefe y está apurado... ¿se la mando y listo?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] studying her phone, pointing at an unknown number and a personal email address",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Número nuevo, correo personal y apuro. Los datos de clientes no salen así."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] in her glass-walled office calling from the desk landline, her laptop closed beside her",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Solo uso canales corporativos. Llamo al regional a su anexo y reporto esto."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] in her glass-walled office smiling with crossed arms, a padlock icon on her laptop screen",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "El regional no sabía nada. ¡Mis clientes no salen del banco!"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Los datos de clientes nunca van a correos personales ni a chats."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Tu gerente regional te pide por WhatsApp la base de clientes en su correo personal. ¿Qué haces?",
+        "opciones": [
+          "A) Se la envío porque es mi superior",
+          "B) Uso solo canales corporativos y reporto el pedido",
+          "C) Le mando solo una parte de la base"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H127",
+    "pedido": "Crea una historieta para el equipo de back office sobre las contraseñas anotadas en post-its.",
+    "guion": {
+      "titulo": "El post-it más curioso",
+      "tema": "contrasenas",
+      "regla_id": "R12",
+      "leccion": "Usa frases de contraseña largas y distintas para cada sistema, y nunca las anotes en papeles a la vista.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] pushing a water-jug delivery cart into a back office, eyeing yellow sticky notes on the monitors",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Cada post-it pegado en un monitor es una clave de regalo."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[PESCADOR] with his water-jug cart leaning over the back-office desk of [ANA], pointing at a sticky note on her monitor",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "¡Qué curioso ese papelito! ¿Es la clave de todos tus sistemas?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at her back-office desk chatting with [PESCADOR], tapping the sticky note on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Es la misma para todo, así no se me olvida..."
+            },
+            {
+              "personaje": "El Pescador",
+              "texto": "¡Qué ingeniosa! ¿Me la dejas ver de cerquita?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "[ANA] at her back-office desk covering the sticky note with her hand as [PESCADOR] walks away with his cart",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¿Por qué le interesa tanto? Clave a la vista y la misma en todo: ¡doble error!"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at her back-office desk dropping the sticky note into a shredder, a password manager open on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Cambio mis claves por frases largas, una por sistema, en el gestor corporativo."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] at her back-office desk smiling at a clean monitor with no sticky notes",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Monitor limpio y ninguna clave a la vista."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Frases largas, una por sistema y jamás en un papel a la vista."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "¿Dónde conviene guardar tus contraseñas del trabajo?",
+        "opciones": [
+          "A) En el gestor corporativo, con frases largas y distintas",
+          "B) En un post-it debajo del teclado",
+          "C) Uso la misma clave para todo y así no la anoto"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H128",
+    "pedido": "Necesito una historieta para los practicantes que recién se incorporan. Quiero mostrar a alguien que, con mucha confianza y por WhatsApp, le pide prestada la contraseña a una practicante. Que quede claro cómo responder.",
+    "guion": {
+      "titulo": "Préstame tu usuario, amiga",
+      "tema": "contrasenas",
+      "regla_id": "R11",
+      "leccion": "No compartas tu contraseña con nadie, ni con compañeros, jefes o TI: cada acceso queda registrado a tu nombre.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] lounging on a worn sofa, typing a friendly chat message full of emojis on his phone",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Un 'amiga' y un par de emojis, y la practicante me presta su clave."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] at a shared intern workstation with a coffee mug, reading a chat from an unsaved number",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "¡Amiga! Préstame tu usuario un ratito, el mío se bloqueó. Porfa."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "¿Amiga? Debe ser alguien del grupo de practicantes..."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at the shared intern workstation starting to type a reply on her phone, then hesitating",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Dale, son cinco minutitos. ¡Te invito un café!"
+            },
+            {
+              "personaje": "Ana",
+              "texto": "Todos aquí son buena onda... ¿le hago el favor?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] frowning at her phone, the unsaved number and the request on screen",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Ni tengo guardado este número. Y lo que se haga con mi clave queda a mi nombre."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at the shared intern workstation typing a polite reply, a help desk extension card pinned beside her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Lo siento, no presto mi clave. Llama a mesa de ayuda para desbloquearte."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] at the shared intern workstation smiling, putting her phone away, a padlock icon on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Mi clave es solo mía, aunque me la pidan con cariño."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Tu contraseña no se presta: ni a compañeros, ni a jefes, ni a TI."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Alguien que dice ser compañero te escribe: 'préstame tu usuario un ratito'. ¿Qué haces?",
+        "opciones": [
+          "A) Se lo presto si promete cambiar la clave luego",
+          "B) Se lo dicto por llamada para que no quede escrito",
+          "C) Me niego amablemente y lo derivo a mesa de ayuda"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H129",
+    "pedido": "Arma una historieta sobre un enlace que llega por WhatsApp para 'validar' la cuenta del sistema.",
+    "guion": {
+      "titulo": "El coordinador del enlace corto",
+      "tema": "phishing",
+      "regla_id": "R02",
+      "leccion": "Nunca ingreses tu usuario y clave desde un enlace recibido: entra escribiendo la dirección oficial o desde el favorito.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] at a cluttered desk shortening a link on his laptop, a phone ready to send a message",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Firmo como coordinador de prácticas y los nuevos no se atreven a dudar."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] at an intern desk with a training binder open, reading a chat message on her phone",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Soy tu coordinador. Valida tu cuenta hoy en este enlace o pierdes tu asistencia."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "¿Mi coordinador, por WhatsApp?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at her intern desk tapping the link, a login page opening on her phone",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Si lo pide mi coordinador, mejor le hago caso... ¿pongo mi usuario aquí?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] comparing a shortened link on her phone with an unfamiliar login page",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Enlace acortado y un login que nunca había visto. Ahí no pongo mi clave."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at her intern desk typing the official address into her work browser, a report button on screen",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Cierro el chat, entro por la dirección oficial y lo reporto."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] at her intern desk smiling, the official intranet open on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Mi cuenta estaba en orden. ¡El enlace era el anzuelo!"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Usuario y clave solo en la dirección oficial, nunca desde un enlace."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Te llega por WhatsApp un enlace para 'validar tu cuenta' firmado por tu coordinador. ¿Qué haces?",
+        "opciones": [
+          "A) Cierro el mensaje, entro por la dirección oficial y reporto",
+          "B) Abro el enlace y solo ingreso mi usuario",
+          "C) Respondo preguntando si es real y luego entro"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H130",
+    "pedido": "Extensiones de navegador no autorizadas",
+    "guion": {
+      "titulo": "La extensión milagrosa",
+      "tema": "software",
+      "regla_id": "R17",
+      "leccion": "No instales programas ni extensiones que TI no haya autorizado, aunque prometan que trabajarás más rápido.",
+      "personajes": [
+        "Ana"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "a browser window on an office monitor showing a free extension ad with five-star badges and a big download button",
+          "dialogos": [
+            {
+              "personaje": "Narrador",
+              "texto": "Banca personal, hora punta. Un anuncio promete hacer el trabajo solo."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] at her personal banking desk, the client chair empty, reading the extension ad on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "'La usan miles de asesores'... ¿y llena los formularios sola?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at her personal banking desk beside a stack of pending forms, moving the cursor toward the download button",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Con tantos formularios pendientes, me vendría bien. Si es tan confiable..."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] frowning at a permissions pop-up with a red warning icon on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¿Leer todas las páginas que visito? Y TI no la autorizó. Ni hablar."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at her personal banking desk closing the pop-up and filling out a software request form on the intranet",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Si de verdad la necesito, se la pido a TI por el canal oficial."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] at her personal banking desk greeting a client who sits down across from her, smiling",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Sin atajos raros: trabajo con lo que TI aprobó."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Solo se instalan programas y extensiones autorizados por TI."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Una extensión 'muy confiable' promete llenar tus formularios, pero pide leer todas las páginas. ¿Qué haces?",
+        "opciones": [
+          "A) La instalo porque tiene buenas reseñas",
+          "B) No la instalo y pido la herramienta a TI por el canal oficial",
+          "C) La pruebo un día y luego la borro"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H131",
+    "pedido": "Prepara una historieta para los practicantes sobre memorias USB encontradas en el banco.",
+    "guion": {
+      "titulo": "El USB del sorteo",
+      "tema": "usb",
+      "regla_id": "R14",
+      "leccion": "No conectes memorias USB encontradas o de origen desconocido: entrégalas al área de seguridad.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] crouching in a bank parking lot, leaving a USB stick with a shiny gift-bow sticker near a car",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Le pongo 'Ganadores del sorteo' y alguien lo conecta, seguro."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] with an intern backpack in the bank parking lot, picking up the USB stick with a curious smile",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¿'Ganadores del sorteo'? ¿Y si yo estoy en la lista de premiados?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at her intern desk moving the USB stick toward the computer port",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Solo un vistazo rápido... ¡quizá me gané algo!"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "[ANA] at her intern desk pulling the USB stick back from the port with a thoughtful frown",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Tirado en el estacionamiento y con etiqueta llamativa... es una carnada."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at the security front desk handing the USB stick to a security officer",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Lo encontré en el estacionamiento. No lo conecté: aquí lo tienen."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] back at her intern desk smiling, the computer ports empty",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "El único premio era no caer."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Un USB encontrado no se conecta: se entrega a seguridad."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Encuentras en el estacionamiento un USB con la etiqueta 'Ganadores del sorteo'. ¿Qué haces?",
+        "opciones": [
+          "A) Lo conecto para ver si gané",
+          "B) Lo conecto en una PC sin datos importantes",
+          "C) Lo entrego a seguridad sin conectarlo"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H132",
+    "pedido": "Hazme una historieta bacán para los asesores de banca personal sobre lo que no se sube a redes, porfa.",
+    "guion": {
+      "titulo": "La historia del fotocheck",
+      "tema": "redes_sociales",
+      "regla_id": "R28",
+      "leccion": "No publiques en redes fotos de tu puesto, pantallas, credencial ni información interna de {BANCO}.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] scrolling social media on his phone at night, zooming into a photo of an employee badge",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Un 'colega' cariñoso y me muestran credencial y pantalla."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] at her personal banking desk during a break, reading a new comment on her social media story",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "¡Qué orgullo, colega! Sube otra donde se vea tu pantalla nueva."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "¡Comentan mi historia del primer día en el puesto nuevo!"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at her personal banking desk raising her phone to photograph her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Ya, una foto más de mi puesto. Total, es un colega..."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] staring at her own story on the phone, a badge and a monitor visible in the photo",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¿Colega? No lo conozco. Y en mi historia se ven mi fotocheck y mi pantalla."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at her personal banking desk deleting the story on her phone, holding it away from the monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "La borro ya, y desde hoy reviso qué se ve antes de publicar."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] in a park at lunchtime taking a selfie with only trees behind her, smiling",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¡Ahora sí: selfie sin fotocheck ni pantallas!"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Tu puesto, tu pantalla y tu credencial no son contenido para redes."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Subiste una historia de tu primer día donde se ve tu fotocheck y tu pantalla. ¿Qué haces?",
+        "opciones": [
+          "A) La borro y reviso qué se ve antes de publicar",
+          "B) La dejo, total solo dura 24 horas",
+          "C) Solo la oculto para los desconocidos"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H133",
+    "pedido": "Haz una historieta para los asesores de banca personal sobre SMS que piden el código del token.",
+    "guion": {
+      "titulo": "El token que vencía",
+      "tema": "smishing",
+      "regla_id": "R05",
+      "leccion": "Ningún SMS de {BANCO} te pedirá claves, tokens ni códigos: no respondas ni abras su enlace.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] at a desk with several cheap phones lined up, sending mass text messages",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "'Tu token vence en 15 minutos'. Con ese apuro me mandan el código."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] at her personal banking desk between clients, her phone lighting up with a new text message",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "{BANCO}: tu token vence en 15 min. Responde con tu código o se bloqueará."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "¿Mi token vence ya?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at her personal banking desk glancing anxiously at the wall clock, her thumb over the reply field",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Tengo un cliente en cinco minutos... ¿respondo con el código y listo?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] narrowing her eyes at an unknown sender number and a link on her phone",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Número desconocido, un enlace y me piden un código. El banco no hace eso."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at her personal banking desk deleting the text message and opening a security report form on her computer",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "No respondo nada: lo borro y aviso a seguridad."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] at her personal banking desk welcoming a client with a calm smile",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Mi token sigue intacto y yo, tranquila."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Ningún SMS de {BANCO} te pedirá tokens, claves ni códigos."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un SMS dice que tu token vence en 15 minutos y te pide responder con el código. ¿Qué haces?",
+        "opciones": [
+          "A) Respondo rápido para no perder el token",
+          "B) Abro el enlace para revisar si es real",
+          "C) No respondo, lo borro y lo reporto a seguridad"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H134",
+    "pedido": "Oye, ¿me ayudas con una historieta para los de TI? Sobre esas notificaciones de aprobación que llegan sin que las pidas.",
+    "guion": {
+      "titulo": "El falso SOC insistente",
+      "tema": "doble_factor",
+      "regla_id": "R13",
+      "leccion": "Si te llegan aprobaciones de doble factor que no iniciaste, recházalas y repórtalas: alguien tiene tu contraseña.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] at night with a laptop, pressing a login button again and again, a list of stolen passwords beside him",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Ya tengo su clave. Solo falta que me apruebe el doble factor."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] at her IT desk late in the evening, server racks blinking behind her, phone buzzing with approval prompts",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¿Cinco aprobaciones seguidas? Yo no he iniciado sesión en nada."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at her IT desk with server racks behind her, reading a chat on her phone, her thumb near approve",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Te escribe el SOC. Aprueba la notificación, es por la migración."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "Si lo pide el SOC... ¿apruebo para que dejen de llegar?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] holding her phone, a pile of approval requests on screen, her thumb hovering over reject",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Pedidos repetidos, a deshoras y que no pedí: alguien tiene mi clave."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at her IT desk tapping reject on her phone while changing her password on her workstation",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Rechazo todo, cambio mi contraseña y lo reporto al SOC real."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] at her IT desk wearing a headset, smiling, a green shield icon on her monitor and server racks behind her",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "El SOC real no pidió nada. ¡Bien rechazado!"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Si no iniciaste sesión, no apruebes: tu clave ya está en otras manos."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Te llegan varias aprobaciones que no pediste y alguien 'de seguridad' te pide aceptarlas. ¿Qué haces?",
+        "opciones": [
+          "A) Apruebo una para que dejen de llegar",
+          "B) Rechazo, cambio mi contraseña y reporto",
+          "C) Las ignoro y sigo trabajando"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H135",
+    "pedido": "Quiero una historieta sobre qué hacer si una llamada telefónica te llevó a caer en un engaño.",
+    "guion": {
+      "titulo": "La llamada del amable Lucho",
+      "tema": "incidente",
+      "regla_id": "R29",
+      "leccion": "Si hiciste clic o diste datos, avisa ya a seguridad: reportar rápido reduce el daño y no trae sanción.",
+      "personajes": [
+        "Ana"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "a desk phone ringing in a busy open office, its caller display glowing, a coffee mug beside it",
+          "dialogos": [
+            {
+              "personaje": "Narrador",
+              "texto": "Media mañana. Llama alguien que suena a compañero de toda la vida."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] at her open-office desk answering the desk phone with a friendly smile",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¡Lucho, cuánto tiempo! ¿Que abra el enlace que me mandaste?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at her open-office desk on the phone, clicking a link in an email while nodding along",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Ya lo abrí... ¿también pide mi clave? Bueno, si tú lo dices..."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "[ANA] at her open-office desk after hanging up, staring as windows open by themselves on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Pidió datos tras el clic y la PC se mueve sola. Ese no era Lucho."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at her open-office desk calling the security team on her mobile phone, a determined look",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Seguridad, abrí un enlace tras una llamada y mi PC va rara. ¿La desconecto?"
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] at her open-office desk unplugging the network cable while still on the phone, relieved",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Cable desconectado, como me indicaron. ¡Qué bueno que avisé!"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Reportar rápido reduce el daño, y nadie te sanciona por avisar."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Tras una llamada amable abriste un enlace y tu PC empezó a actuar raro. ¿Qué haces?",
+        "opciones": [
+          "A) Reporto de inmediato a seguridad y sigo sus indicaciones",
+          "B) Reinicio la PC y no le cuento a nadie",
+          "C) Espero a ver si se arregla sola"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H136",
+    "pedido": "Crea un cómic sobre SMS falsos para el personal de TI.",
+    "guion": {
+      "titulo": "La prueba que no era",
+      "tema": "smishing",
+      "regla_id": "R05",
+      "leccion": "{BANCO} no te pedirá claves, tokens ni códigos por SMS, ni siquiera para una prueba: no respondas.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] at a kitchen table with a text-sending gadget and a pile of SIM cards",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "A los de TI les encanta ayudar. Les pido una mano con una 'prueba'."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] in an IT office surrounded by monitors full of code, reading a text message on her phone",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "¡Ayúdanos a probar el nuevo token! Responde con tu código, porfa."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "¿Una prueba del token por SMS?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] in the IT office typing a reply on her phone, then pausing mid-message",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Echar una mano a otra área es parte del trabajo... ¿les mando el código?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] tapping the sender number on her phone, frowning at a link and a code request",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Remitente desconocido, un enlace y piden mi código. Ningún área pide eso."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] in the IT office deleting the text message and filing a security ticket on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "No respondo: lo borro y abro un reporte a seguridad."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] in the IT office standing and waving to her teammates across the desks, a shield icon on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¡Ojo, equipo! Ese SMS de prueba es falso."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Ni para ayudar en una prueba: los códigos no se dan por SMS."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un SMS te pide ayuda para 'probar el nuevo token' respondiendo con tu código. ¿Qué haces?",
+        "opciones": [
+          "A) Respondo, es solo una prueba interna",
+          "B) No respondo, borro el SMS y lo reporto",
+          "C) Abro el enlace para ver quién lo envía"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H137",
+    "pedido": "Historieta para banca empresa: datos de clientes que salen del banco.",
+    "guion": {
+      "titulo": "El viaje por tu cartera",
+      "tema": "datos_clientes",
+      "regla_id": "R22",
+      "leccion": "Los datos de clientes no se envían ni se suben a correos personales, chats o servicios externos, ni por un premio.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] designing a flashy prize email on his laptop, trophy and airplane graphics on the screen",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "'Ganaste el viaje del año'. Solo pido que suban su cartera de clientes."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] in a corporate banking office with a city view, reading an email with a trophy image on her monitor",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "¡Felicidades! Ganaste un viaje. Sube tu cartera de clientes para reclamarlo."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "¿Gané el viaje del año?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] in her corporate banking office with a city view, dragging a client spreadsheet toward an upload page",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Solo debo subir mi cartera de empresas a esta nube... ¿qué tanto puede pasar?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] frowning at an external upload page and an unfamiliar sender address",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Una nube externa y un remitente de afuera. Mis clientes no salen del banco."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] in her corporate banking office clicking a report button, a locked folder icon on her screen",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Reporto el correo. Los datos de clientes viajan solo por canales del banco."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] in her corporate banking office holding a coffee by the window with the city view, relaxed",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Me quedo sin viaje, pero mis clientes siguen protegidos."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Ningún premio justifica sacar datos de clientes de {BANCO}."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un correo te promete un viaje si subes tu cartera de clientes a una nube externa. ¿Qué haces?",
+        "opciones": [
+          "A) La subo, es la única forma de ganar el premio",
+          "B) Envío solo los nombres, sin montos",
+          "C) No subo nada, reporto el correo y uso solo canales corporativos"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H138",
+    "pedido": "Diseña una historieta sobre una llamada de alguien que se hace pasar por cliente empresarial.",
+    "guion": {
+      "titulo": "El hijo del dueño",
+      "tema": "ingenieria_social",
+      "regla_id": "R23",
+      "leccion": "Antes de dar información de una cuenta, verifica la identidad del cliente con el procedimiento oficial, aunque insista.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a parked car wearing a headset, flipping through a company brochure",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Hablo como cliente de toda la vida. La confianza abre cuentas."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] at her corporate banking desk with a headset, stacks of client folders around her",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "¡Ana, qué gusto! Soy el hijo del dueño. Dime el saldo, tú me conoces."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "¿El hijo del dueño?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at her corporate banking desk with her headset, opening the client account on her screen",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Anda, Ana, si nos conocemos hace años. No me hagas perder tiempo."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "Suena tan amable y conoce tan bien la empresa... ¿le paso el saldo y ya?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "[ANA] at her corporate banking desk raising an eyebrow at the client file, the authorized contacts list highlighted",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Llama a nombre de un familiar y no figura como autorizado. No doy nada."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at her corporate banking desk speaking calmly into her headset, a verification checklist in front of her",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Con gusto, pero primero aplico la verificación oficial de identidad."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] at her corporate banking desk taking off her headset after the call, a calm smile",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Colgó apenas pedí verificarlo. Ahí estaba la prueba."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Sin verificación oficial no se da información de ninguna cuenta."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Alguien llama 'a nombre del dueño' de una empresa cliente y pide el saldo con mucha confianza. ¿Qué haces?",
+        "opciones": [
+          "A) Aplico la verificación oficial y no doy datos sin ella",
+          "B) Le doy el saldo porque conoce al dueño",
+          "C) Le doy solo los últimos movimientos"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H139",
+    "pedido": "Elabora una historieta para los ejecutivos de banca empresa sobre quién se cuela detrás de ti en las puertas.",
+    "guion": {
+      "titulo": "La canasta en la puerta",
+      "tema": "acceso_fisico",
+      "regla_id": "R24",
+      "leccion": "No dejes pasar a nadie detrás de ti a zonas restringidas: cada persona marca su propia credencial.",
+      "personajes": [
+        "Ana"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "a courier hidden behind a huge ribboned gift basket, waiting beside a badge-access door in a corporate banking hallway",
+          "dialogos": [
+            {
+              "personaje": "Narrador",
+              "texto": "Piso de banca empresa. Alguien espera con las manos ocupadas."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] tapping her badge at the badge-access door while the courier hidden behind the gift basket steps close behind her",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¿Que la canasta es el premio al ejecutivo del mes? ¿Y quieres pasar conmigo?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] holding the badge-access door open, smiling at the gift basket as the courier moves to slip through",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¿Y si el premio es para mí? Bueno, pasa, tienes las manos ocupadas..."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "[ANA] stopping the badge-access door half-closed, noticing the courier behind the gift basket wears no badge",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Un momento: sin credencial y apurado por entrar. Así no."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at the badge-access door smiling politely, pointing the courier toward the security desk down the hallway",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Cada uno marca su credencial. Seguridad te anunciará con gusto."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] at her corporate banking desk, the badge-access door closed in the background, a calm smile",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Si el premio es real, llegará por recepción."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Nadie entra detrás de ti: cada persona marca su propia credencial."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Alguien con una canasta de premio te pide sostener la puerta del área restringida. ¿Qué haces?",
+        "opciones": [
+          "A) Le abro, tiene las manos ocupadas",
+          "B) Le pido amablemente que marque su credencial o llame a seguridad",
+          "C) Lo dejo pasar si dice que es para mi jefe"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H140",
+    "pedido": "Me gustaría una historieta de un engaño presencial: alguien sin credencial se mete a un área interna.",
+    "guion": {
+      "titulo": "El técnico del susto",
+      "tema": "acceso_fisico",
+      "regla_id": "R25",
+      "leccion": "Lleva tu credencial visible dentro de {BANCO} y reporta a cualquier persona sin identificación en áreas internas.",
+      "personajes": [
+        "Ana"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "a badge-less man in grey overalls carrying a toolbox into a back office with filing cabinets and a large printer",
+          "dialogos": [
+            {
+              "personaje": "Narrador",
+              "texto": "Back office, nueve de la mañana. Un 'técnico' llega sin anunciarse."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] at her back-office desk turning toward the man in grey overalls, who points nervously at the printer",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¿Que si no revisas la impresora hoy se pierden los reportes del mes?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at her back-office desk looking worried at a pile of monthly reports, the man in grey overalls waiting",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¡Qué susto! Sin esos reportes se cae el cierre... Mejor revísala rápido."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "[ANA] at her back-office desk noticing that no badge hangs from the neck of the man in grey overalls",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "No lleva credencial y nadie avisó de un técnico. El miedo es para apurarme."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at her back-office desk calling security on the desk phone, kindly gesturing the man in grey overalls to wait",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¿Me muestras tu credencial? Mientras, aviso a seguridad para que te acompañe."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] at her back-office desk relaxed, a security guard escorting the man in grey overalls out of the office",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "La impresora estaba perfecta. El susto era el truco."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Lleva tu credencial a la vista y reporta a quien no tenga una."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un técnico sin credencial te asusta diciendo que la impresora fallará si no la revisa ya. ¿Qué haces?",
+        "opciones": [
+          "A) Lo dejo trabajar para evitar problemas",
+          "B) Le presto mi credencial para que se mueva",
+          "C) Le pregunto con amabilidad por su credencial y aviso a seguridad"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H141",
+    "pedido": "Genera una historieta para el personal nuevo sobre qué hacer con un correo sospechoso.",
+    "guion": {
+      "titulo": "Reenviar no es reportar",
+      "tema": "reporte",
+      "regla_id": "R04",
+      "leccion": "Reporta los correos sospechosos con el botón de reporte y no los reenvíes a tus compañeros para preguntar.",
+      "personajes": [
+        "Ana"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "an inbox on a monitor in a new-hire area, a message with a pleading icon and a link at the top",
+          "dialogos": [
+            {
+              "personaje": "Narrador",
+              "texto": "Primera semana de Ana. Un correo pide ayuda con mucha insistencia."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] at a new-hire desk with a welcome kit, reading the pleading email on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "'Ayúdame, llena esto por favor, es urgente'... ¿Será de alguien del banco?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at her new-hire desk pressing send on a forward of the email to her whole team",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Lo reenvío al equipo y les pregunto si es real. ¡Enviado!"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "[ANA] at her new-hire desk freezing, coworkers behind her opening the same email on their monitors",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¡Ay, no! Al reenviarlo, más gente puede abrir el enlace."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at her new-hire desk clicking a report button on the email toolbar, turning to warn her coworkers",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¡No abran el enlace! Lo reporto con el botón y luego lo borro."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] at her new-hire desk with a relieved sigh, a clean inbox on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Lección aprendida en mi primera semana."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Los correos dudosos se reportan con el botón, nunca se reenvían."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Te llega un correo dudoso que pide ayuda con urgencia. ¿Qué haces?",
+        "opciones": [
+          "A) Lo reporto con el botón de reporte y luego lo borro",
+          "B) Lo reenvío al grupo para preguntar si es real",
+          "C) Respondo al remitente para confirmar"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H142",
+    "pedido": "Te pido una historieta para todo el personal del banco. El tema es un correo que anuncia un premio y que los compañeros se reenvían para preguntar si es cierto. Debe quedar claro cómo se reporta.",
+    "guion": {
+      "titulo": "El vale que todos reenviaron",
+      "tema": "reporte",
+      "regla_id": "R04",
+      "leccion": "Ante un correo sospechoso usa el botón de reporte y bórralo; reenviarlo a compañeros solo esparce el engaño.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] pressing send on a mass email with a gift card image, a long list of recipients on his screen",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Un vale de regalo para todo el banco. Que se lo reenvíen entre ellos."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] at her office desk, her inbox filling with forwarded copies of the same prize email",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "¡Felicidades! Ganaste un vale de 500 soles. Reclámalo hoy aquí."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "Tres compañeros me reenvían el mismo premio preguntando si es real..."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at her office desk, the cursor over the forward button, about to send the email to more coworkers",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Quinientos soles... ¿se lo paso a los demás para ver qué opinan?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] comparing the forwarded copies side by side, frowning at the repeated message",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Todos recibimos el mismo correo. Reenviarlo solo lo esparce más."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at her office desk clicking a report button on her email toolbar, then deleting the email",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Lo reporto con el botón y después lo borro."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] standing by her office desk waving at nearby coworkers, a shield icon on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¡Chicos, botón de reporte y a la papelera! Nada de reenviar."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Ante la duda, botón de reporte: reenviar le hace el trabajo al estafador."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un compañero te reenvía un correo de premio para preguntarte si es real. ¿Qué haces?",
+        "opciones": [
+          "A) Lo reenvío a otros para conocer su opinión",
+          "B) Lo reporto con el botón, lo borro y le pido que haga lo mismo",
+          "C) Abro el enlace para comprobarlo"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H143",
+    "pedido": "Habla, ¿me haces una historieta para la gente del call center? Que sea de un adjunto raro que llega por correo.",
+    "guion": {
+      "titulo": "El comprobante comprimido",
+      "tema": "malware",
+      "regla_id": "R03",
+      "leccion": "No abras adjuntos que no esperabas, como comprimidos o archivos con macros, aunque parezcan legítimos: repórtalos.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] compressing a file into a zip archive on his laptop, smirking at the screen",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Un cliente 'desesperado' pide ayuda. Nadie se niega a ayudar."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] in a call center cubicle wearing a headset, reading an email with a zip attachment on her screen",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Ayúdame, por favor: abre mi comprobante y habilita el contenido. ¡Urge!"
+            },
+            {
+              "personaje": "Ana",
+              "texto": "Pobre cliente, suena desesperado..."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] in her call center cubicle, the cursor over the zip attachment, about to double-click",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Si no lo abro, el cliente se queda sin ayuda... ¿lo reviso un momentito?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] pointing at the zip attachment icon and a macro warning banner",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Un .zip que no esperaba y que pide habilitar macros. No lo abro."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] in her call center cubicle clicking a report button while talking to security through her headset",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Seguridad, les reporto un adjunto sospechoso para que lo analicen."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] in her call center cubicle taking the next call with a confident smile",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Ayudo a mis clientes, pero sin abrir adjuntos raros."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Adjunto que no esperabas, adjunto que no se abre."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un supuesto cliente te pide ayuda y adjunta un comprobante en .zip. ¿Qué haces?",
+        "opciones": [
+          "A) Lo abro, el cliente necesita ayuda",
+          "B) Lo descomprimo solo para ver el nombre del archivo",
+          "C) No lo abro y lo reporto a seguridad para que lo analicen"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H144",
+    "pedido": "Pucha, en el back office todos escanean cualquier QR. ¿Me armas una historieta sobre eso?",
+    "guion": {
+      "titulo": "El QR del casero",
+      "tema": "qr",
+      "regla_id": "R19",
+      "leccion": "No escanees códigos QR pegados en la oficina o lugares públicos sin verificar su dirección antes de abrirla.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] carrying a stack of lunch boxes, sticking a QR sticker over another one on a break room menu board",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Soy 'el del menú de siempre'. Nadie desconfía de su casero."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] in the office break room pointing her phone at the menu board QR, a link preview popping up",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "El casero de siempre puso un QR nuevo para pedir el menú."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] in the office break room looking at a payment form on her phone, reaching for her card",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Pide mi tarjeta para pagar el almuerzo... si es el casero, será normal, ¿no?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] peeling the corner of the sticker to reveal another QR code underneath",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Un QR pegado sobre otro y una dirección que no es la oficial. ¡Trampa!"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] in the office break room calling security, the peeled sticker sealed in a plastic bag",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "No lo abro. Aviso a seguridad para que retiren el sticker."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] in the office break room eating lunch at a table, the menu board behind her with a single QR code",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Al casero de verdad le pago en persona, como siempre."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Antes de escanear un QR pegado, revisa la dirección; si dudas, avisa."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "En el comedor aparece un QR nuevo pegado encima del anterior. ¿Qué haces?",
+        "opciones": [
+          "A) No lo abro y aviso a seguridad para que lo retiren",
+          "B) Lo escaneo, lo puso el casero de siempre",
+          "C) Pago con el QR y luego reviso el voucher"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H145",
+    "pedido": "Ya pues, hazme una historieta para los del call center sobre los SMS de multas que asustan a cualquiera.",
+    "guion": {
+      "titulo": "La multa de dos horas",
+      "tema": "smishing",
+      "regla_id": "R06",
+      "leccion": "Desconfía de mensajes urgentes de premios, bloqueos o multas: verifica siempre por un canal oficial que tú elijas.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a cramped room setting a countdown timer next to a phone that sends threatening texts",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Una multa falsa y dos horas de plazo. El miedo hace el resto."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] in a call center cubicle on a break, headset around her neck, alarmed at a text on her phone",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Multa impaga. Paga en 2 horas o embargamos tu cuenta."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "¿Multa? ¡Si ni tengo carro!"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] in her call center cubicle with her thumb over a payment link on her phone, biting her lip",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¿Y si es de verdad? Un embargo sería terrible... Pago y me olvido."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] taking a deep breath, examining a payment link and a ticking deadline on her phone",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Amenaza, plazo de horas y un enlace para pagar. Me quieren asustar."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] in her call center cubicle typing an official address into a browser, her phone face down",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "No respondo. Reviso yo misma en la página oficial, sin usar su enlace."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] in her call center cubicle putting her headset back on with a relieved smile",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Ninguna multa a mi nombre. ¡Susto superado!"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Multas, premios o bloqueos urgentes: verifica por un canal que tú elijas."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un SMS dice que tienes una multa y que embargarán tu cuenta en 2 horas. ¿Qué haces?",
+        "opciones": [
+          "A) Pago desde el enlace para evitar el embargo",
+          "B) No respondo y verifico por un canal oficial que yo elija",
+          "C) Llamo al número que viene en el SMS"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H146",
+    "pedido": "Desarrolla una historieta para el personal nuevo sobre dejar la computadora desbloqueada al levantarse.",
+    "guion": {
+      "titulo": "Solo un café",
+      "tema": "pantalla",
+      "regla_id": "R15",
+      "leccion": "Bloquea tu pantalla con Windows + L cada vez que te levantes del puesto, aunque sea por un minuto.",
+      "personajes": [
+        "Ana"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "an open-plan office of new hires, a visitor in a grey suit seen from behind pausing near empty workstations",
+          "dialogos": [
+            {
+              "personaje": "Narrador",
+              "texto": "Primer mes de Ana. Todo el piso parece de confianza."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] at her desk in the open-plan office, a customer file open on her unlocked screen",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Uf, por fin terminé esta ficha. Me merezco un café."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] standing up from her desk in the open-plan office with a coffee mug, her screen still unlocked",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Solo voy por un café. Aquí todos somos de confianza, ¿no?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "[ANA] in the open-plan office turning back with surprise to see the visitor in a grey suit near her open screen",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¿Y ese señor que no conozco? Lo que haga en mi sesión queda a mi nombre."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] back at her desk in the open-plan office pressing two keys as a lock screen appears on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Windows + L antes de levantarme, aunque sea por un minuto."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] in the office kitchen holding her coffee mug and smiling, her locked desk visible in the distance",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Ahora sí, mi café tranquila."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Pantalla que dejas, pantalla que bloqueas con Windows + L."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Vas por un café un minuto y tu equipo muestra datos de clientes. ¿Qué haces?",
+        "opciones": [
+          "A) Lo dejo así, es solo un minuto",
+          "B) Le pido a un compañero que lo vigile",
+          "C) Bloqueo con Windows + L antes de levantarme"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H147",
+    "pedido": "Prepara una historieta para el personal de TI que gestiona contratos con proveedores. La idea es un WhatsApp de un supuesto gerente del proveedor de licencias que pide cambiar la cuenta de pago. Debe mostrar cómo validarlo.",
+    "guion": {
+      "titulo": "El gerente que cambió de cuenta",
+      "tema": "fraude_del_jefe",
+      "regla_id": "R10",
+      "leccion": "No cambies la cuenta de un proveedor por un pedido de correo o chat sin validarlo con el procedimiento oficial.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] copying a vendor logo onto a chat profile on his phone, printed invoices spread on his desk",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Me hago pasar por el gerente del proveedor. A un gerente no se le discute."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] in an IT office with server racks, reading a chat message beside an open license invoice",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Soy el gerente general. Cambiamos de cuenta: paga la renovación aquí hoy."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "¿Cambio de cuenta justo el día del pago?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] in the IT office with server racks, opening the vendor payment form on her monitor",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Si no pagas hoy, mañana se caen las licencias de todo el banco."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "Lo pide el gerente general... ¿actualizo la cuenta de una vez?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] comparing the chat number with the registered vendor contact on her screen",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Número distinto al registrado, cuenta nueva y apuro por pagar. No cambio nada."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] in the IT office calling from her desk phone, the vendor file with its registered contact on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Llamo al contacto registrado del proveedor para validar el pedido."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] in the IT office hanging up the desk phone with a relieved smile, server racks behind her",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "El proveedor no cambió nada. ¡Era un impostor!"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Una cuenta de proveedor solo cambia con el procedimiento oficial."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "El 'gerente' de un proveedor te escribe por WhatsApp para cambiar hoy la cuenta de pago. ¿Qué haces?",
+        "opciones": [
+          "A) Valido llamando al contacto registrado del proveedor",
+          "B) Cambio la cuenta porque lo pide un gerente",
+          "C) Le pido por el mismo chat una foto de su DNI"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H148",
+    "pedido": "Haz una historieta para los gerentes de agencia que hacen teletrabajo algunos días. Quiero mostrar el riesgo de dejar la laptop del banco desatendida en casa, incluso con alguien que parece de confianza. Que se vea qué hacer.",
+    "guion": {
+      "titulo": "El técnico que cuidaba laptops",
+      "tema": "trabajo_remoto",
+      "regla_id": "R27",
+      "leccion": "En teletrabajo, cuida que nadie vea tu pantalla y nunca dejes el equipo de {BANCO} desatendido ni en otras manos.",
+      "personajes": [
+        "Ana",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] at the front door of a house, holding a toolbox and a boxed router",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Vengo a 'instalar el internet'. En casa, la gente baja la guardia."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] in her home office beside an open bank laptop showing reports, while [PESCADOR] sets a router next to it",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Tranquila, esto toma un rato. Sigue con tus cosas."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] in her home office standing up with an empty mug, [PESCADOR] beside the open laptop",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Ve por tu café, yo te cuido la laptop. Soy de confianza."
+            },
+            {
+              "personaje": "Ana",
+              "texto": "Bueno, solo un minuto... parece buena gente."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] glancing back at her laptop full of agency reports, [PESCADOR] leaning toward the screen",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Reportes de la agencia a la vista y un desconocido al lado. Ni un segundo."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] in her home office locking and closing the laptop, then carrying it under her arm",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Bloqueo la laptop y me la llevo a mi espacio de trabajo."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] working on the bank laptop in a separate room with the door closed, her back to a wall",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Que instale su router. Mi laptop trabaja conmigo."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "En casa también: nadie ve tu pantalla y el equipo nunca queda solo."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Trabajas desde casa y un técnico se ofrece a 'cuidarte' la laptop mientras vas por café. ¿Qué haces?",
+        "opciones": [
+          "A) Acepto, solo será un minuto",
+          "B) Bloqueo el equipo y me lo llevo a mi espacio reservado",
+          "C) Le pido que no toque nada y me voy"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H149",
+    "pedido": "Necesito una historieta para el equipo de back office. Muestra a alguien que, por apuro, ingresa sus datos en una página web falsa y después se da cuenta. Lo importante es que reporte de inmediato y sin miedo.",
+    "guion": {
+      "titulo": "Dos minutos de pánico",
+      "tema": "incidente",
+      "regla_id": "R29",
+      "leccion": "Si entregaste tus datos en una página falsa, repórtalo de inmediato a seguridad: avisar rápido reduce el daño.",
+      "personajes": [
+        "Ana"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "a back-office monitor showing a web pop-up with a countdown timer and a login form, paperwork stacked around it",
+          "dialogos": [
+            {
+              "personaje": "Narrador",
+              "texto": "Cierre de mes en back office. Una ventana exige reingresar en dos minutos."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] at her back-office desk among stacks of paperwork, staring at the countdown pop-up",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¿Dos minutos o se cierra mi sesión? ¡Tengo todo el cierre abierto!"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at her back-office desk typing her username and password quickly into the pop-up",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Pongo mi usuario y clave rápido... ¡listo!"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "[ANA] at her back-office desk pulling back in shock as the page now asks for her token and phone number",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¿Ahora pide mi token y mi celular? Caí: esto no era el sistema."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at her back-office desk on the desk phone with security, unplugging the network cable as instructed",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Puse mi clave en una página falsa. Ya desconecté el cable, como me indican."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] at her back-office desk breathing out with relief, a security analyst nodding beside her",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Me dio vergüenza, pero avisar a tiempo era lo que importaba."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Si ya caíste, avisa de inmediato: reduce el daño y no trae sanción."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Pusiste tu clave en una página y luego te pidió el token. ¿Qué haces?",
+        "opciones": [
+          "A) Cierro la página y no digo nada por vergüenza",
+          "B) Cambio mi clave mañana con calma",
+          "C) Reporto de inmediato a seguridad y sigo sus indicaciones"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H150",
+    "pedido": "Prepárame una historieta para el equipo de TI sobre aprobaciones de acceso que llegan de madrugada.",
+    "guion": {
+      "titulo": "Aprobaciones de madrugada",
+      "tema": "doble_factor",
+      "regla_id": "R13",
+      "leccion": "Rechaza y reporta las aprobaciones de doble factor que no iniciaste: significan que alguien tiene tu contraseña.",
+      "personajes": [
+        "Ana"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "a phone buzzing on a dim home desk at night beside a closed laptop, an approval request on its screen",
+          "dialogos": [
+            {
+              "personaje": "Narrador",
+              "texto": "Pasada la medianoche. La app de siempre pide aprobar un acceso."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[ANA] at her dim home desk at night, a closed laptop beside her, squinting at her buzzing phone",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "¿Una aprobación a esta hora? Recién terminé mi guardia..."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[ANA] at her home desk at night, her thumb drifting toward the approve button on her phone",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "La app de siempre, de confianza... ¿será una sincronización? Apruebo y duermo."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [ANA] wide awake, repeated approval requests stacking up on her phone, the laptop still closed",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Tres pedidos seguidos y mi laptop está cerrada. Yo no inicié nada."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[ANA] at her home desk at night tapping deny on her phone, then changing her password on the opened laptop",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Rechazo, cambio mi contraseña y aviso a seguridad. En ese orden."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[ANA] at her home desk at night sending a report on the laptop, the phone lying quiet beside it",
+          "dialogos": [
+            {
+              "personaje": "Ana",
+              "texto": "Reporte enviado. Ahora sí, a descansar."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Una aprobación que no pediste significa que alguien tiene tu clave."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "A medianoche tu app de confianza te pide aprobar accesos que no iniciaste. ¿Qué haces?",
+        "opciones": [
+          "A) Rechazo, cambio mi contraseña y reporto",
+          "B) Apruebo, la app es la oficial",
+          "C) Silencio el celular hasta mañana"
+        ],
+        "respuesta": "A"
+      }
+    }
+  }
+]

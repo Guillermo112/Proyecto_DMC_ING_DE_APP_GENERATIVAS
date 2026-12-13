@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="784" viewBox="0 0 1080 784" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+    <style>
+      .titulo { font-size: 14px; font-weight: 700; fill: #1d1d1f; }
+      .det { font-size: 12px; fill: #3c3c3c; }
+      .fase { font-size: 13px; font-weight: 700; letter-spacing: 0.06em; fill: #555; }
+      .carril { font-size: 12px; font-weight: 600; }
+      .linea { stroke: #444; stroke-width: 1.6; fill: none; marker-end: url(#flecha); }
+      .texto { fill: #EEECFB; stroke: #5B4FCF; stroke-width: 1.5; }
+      .imagen { fill: #E3F4F1; stroke: #1F8A70; stroke-width: 1.5; }
+      .neutro { fill: #F4F4F2; stroke: #666; stroke-width: 1.5; }
+      .eval { fill: #FFF6E0; stroke: #C88A12; stroke-width: 1.5; }
+      .banda { fill: #FBFBFA; stroke: #D8D8D4; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect width="1080" height="784" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="22" font-weight="700" fill="#1d1d1f">Arquitectura: historietas de capacitación en ciberseguridad</text>
+
+  <!-- ============ FASE 1: ENTRENAMIENTO ============ -->
+  <rect class="banda" x="20" y="66" width="1040" height="282" rx="10"/>
+  <text class="fase" x="40" y="92">FASE 1 · ENTRENAMIENTO (una sola vez, adaptadores guardados en Drive)</text>
+
+  <text class="carril" x="40" y="118" fill="#5B4FCF">Modelo de texto</text>
+  <rect class="texto" x="40" y="126" width="220" height="84" rx="8"/>
+  <text class="titulo" x="54" y="152">Dataset de guiones</text>
+  <text class="det" x="54" y="172">200 ejemplos JSONL</text>
+  <text class="det" x="54" y="190">160 · 20 · 20 + reglas R01–R30</text>
+
+  <rect class="texto" x="300" y="126" width="220" height="84" rx="8"/>
+  <text class="titulo" x="314" y="152">Formato de chat</text>
+  <text class="det" x="314" y="172">system · user · assistant</text>
+  <text class="det" x="314" y="190">train_on_responses_only</text>
+
+  <rect class="texto" x="560" y="126" width="220" height="84" rx="8"/>
+  <text class="titulo" x="574" y="152">Fine-tuning QLoRA</text>
+  <text class="det" x="574" y="172">Unsloth · Qwen3.5-4B en 4 bits</text>
+  <text class="det" x="574" y="190">r 8 / 16 / 32 · 3 épocas</text>
+
+  <rect class="texto" x="820" y="126" width="220" height="84" rx="8" stroke-width="2.5"/>
+  <text class="titulo" x="834" y="152">LoRA de texto</text>
+  <text class="det" x="834" y="172">la de menor pérdida de validación</text>
+  <text class="det" x="834" y="190">salidas/lora_texto_*</text>
+
+  <path class="linea" d="M260,168 H298"/>
+  <path class="linea" d="M520,168 H558"/>
+  <path class="linea" d="M780,168 H818"/>
+
+  <text class="carril" x="40" y="242" fill="#1F8A70">Modelo de imagen</text>
+  <rect class="imagen" x="40" y="250" width="220" height="84" rx="8"/>
+  <text class="titulo" x="54" y="276">Retratos de Ana</text>
+  <text class="det" x="54" y="296">SDXL genera 80 candidatas</text>
+  <text class="det" x="54" y="314">(o selección manual imagenes_ana/)</text>
+
+  <rect class="imagen" x="300" y="250" width="220" height="84" rx="8"/>
+  <text class="titulo" x="314" y="276">Selección con CLIP</text>
+  <text class="det" x="314" y="296">medoide y las 30 más parecidas</text>
+  <text class="det" x="314" y="314">openai/clip-vit-large-patch14</text>
+
+  <rect class="imagen" x="560" y="250" width="220" height="84" rx="8"/>
+  <text class="titulo" x="574" y="276">DreamBooth LoRA</text>
+  <text class="det" x="574" y="296">Diffusers · 400 pasos · rango 16</text>
+  <text class="det" x="574" y="314">palabra clave «anasec»</text>
+
+  <rect class="imagen" x="820" y="250" width="220" height="84" rx="8" stroke-width="2.5"/>
+  <text class="titulo" x="834" y="276">LoRA de Ana</text>
+  <text class="det" x="834" y="296">pytorch_lora_weights.safetensors</text>
+  <text class="det" x="834" y="314">salidas/lora_imagen_ana</text>
+
+  <path class="linea" d="M260,292 H298"/>
+  <path class="linea" d="M520,292 H558"/>
+  <path class="linea" d="M780,292 H818"/>
+
+  <!-- adaptadores bajan a la fase 2 -->
+  <path class="linea" d="M930,210 V230 H1052 V357 H390 V424" style="stroke:#5B4FCF" stroke-dasharray="6 4"/>
+  <path class="linea" d="M1040,316 H1046 V367 H746 V424" style="stroke:#1F8A70" stroke-dasharray="6 4"/>
+
+  <g transform="translate(0,14)">
+  <!-- ============ FASE 2: INFERENCIA ============ -->
+  <rect class="banda" x="20" y="362" width="1040" height="206" rx="10" fill-opacity="0"/>
+  <text class="fase" x="40" y="400">FASE 2 · INFERENCIA: crear_historieta(pedido)</text>
+
+  <rect class="neutro" x="40" y="414" width="176" height="104" rx="8"/>
+  <text class="titulo" x="54" y="440">Pedido libre</text>
+  <text class="det" x="54" y="462">«Haz una historieta</text>
+  <text class="det" x="54" y="480">sobre phishing para</text>
+  <text class="det" x="54" y="498">los cajeros»</text>
+
+  <rect class="texto" x="246" y="414" width="176" height="104" rx="8"/>
+  <text class="titulo" x="260" y="440">Guionista</text>
+  <text class="det" x="260" y="462">Qwen3.5-4B + LoRA</text>
+  <text class="det" x="260" y="480">→ guion JSON de</text>
+  <text class="det" x="260" y="498">6 viñetas y pregunta</text>
+
+  <rect class="neutro" x="452" y="414" width="176" height="104" rx="8"/>
+  <text class="titulo" x="466" y="440">Validación</text>
+  <text class="det" x="466" y="462">14 comprobaciones:</text>
+  <text class="det" x="466" y="480">formato, ortografía,</text>
+  <text class="det" x="466" y="498">Ana presente, lección</text>
+
+  <rect class="imagen" x="658" y="414" width="176" height="104" rx="8"/>
+  <text class="titulo" x="672" y="440">Ilustrador</text>
+  <text class="det" x="672" y="462">SDXL 1152×896 px</text>
+  <text class="det" x="672" y="480">+ LoRA de Ana solo en</text>
+  <text class="det" x="672" y="498">viñetas con [ANA]</text>
+
+  <rect class="neutro" x="864" y="414" width="176" height="104" rx="8"/>
+  <text class="titulo" x="878" y="440">Maquetación</text>
+  <text class="det" x="878" y="462">Pillow: globos, narrador,</text>
+  <text class="det" x="878" y="480">logo, lección y pregunta</text>
+  <text class="det" x="878" y="498">→ página PNG 2×3</text>
+
+  <path class="linea" d="M216,466 H244"/>
+  <path class="linea" d="M422,466 H450"/>
+  <path class="linea" d="M628,466 H656"/>
+  <path class="linea" d="M834,466 H862"/>
+
+  <!-- reintento -->
+  <path class="linea" d="M540,518 V546 H334 V520" stroke-dasharray="4 3"/>
+  <text class="det" x="352" y="561" font-style="italic">si falla: nuevo guion con muestreo (hasta 4 intentos)</text>
+
+  <!-- ============ FASE 3: EVALUACIÓN ============ -->
+  <rect class="banda" x="20" y="588" width="1040" height="128" rx="10"/>
+  <text class="fase" x="40" y="614">FASE 3 · EVALUACIÓN Y NEGOCIO</text>
+
+  <rect class="eval" x="40" y="626" width="245" height="74" rx="8"/>
+  <text class="titulo" x="54" y="652">Texto: base vs. afinado</text>
+  <text class="det" x="54" y="672">formato, regla correcta,</text>
+  <text class="det" x="54" y="689">ROUGE-L, tiempo por guion</text>
+
+  <rect class="eval" x="305" y="626" width="245" height="74" rx="8"/>
+  <text class="titulo" x="319" y="652">Imagen: con vs. sin LoRA</text>
+  <text class="det" x="319" y="672">CLIPScore, consistencia de</text>
+  <text class="det" x="319" y="689">Ana y de El Pescador</text>
+
+  <rect class="eval" x="570" y="626" width="245" height="74" rx="8"/>
+  <text class="titulo" x="584" y="652">Hiperparámetros</text>
+  <text class="det" x="584" y="672">r, alpha y learning rate (texto)</text>
+  <text class="det" x="584" y="689">guidance_scale 5 · 7,5 · 10</text>
+
+  <rect class="eval" x="835" y="626" width="205" height="74" rx="8"/>
+  <text class="titulo" x="849" y="652">Negocio</text>
+  <text class="det" x="849" y="672">costo por historieta</text>
+  <text class="det" x="849" y="689">ROI a 12 meses</text>
+
+  <text class="det" x="40" y="744">Entorno: Google Colab con GPU L4 · Python, Transformers, Unsloth, PEFT, TRL, Diffusers, Pillow · salidas persistentes en Google Drive (salidas/)</text>
+  </g>
+</svg>
