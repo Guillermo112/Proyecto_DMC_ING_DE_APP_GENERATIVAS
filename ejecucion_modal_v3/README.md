@@ -56,6 +56,10 @@ Una segunda corrida en la misma cuenta reutiliza lo ya entrenado gracias a las h
 
 Después de la corrida completa hay que completar en el notebook las celdas marcadas con *"Análisis (completar tras la ejecución)"* y las *Conclusiones*.
 
+### Demo en vivo
+
+Tras la corrida completa, `demo_app.py` genera historietas nuevas a pedido con los modelos ya entrenados, sin reentrenar nada. Los pasos están en [README_DEMO.md](README_DEMO.md).
+
 ## Estilo del kit visual
 
 La primera ejecución mostró que el prompt "comic book illustration" hacía que SDXL dibujara cómic americano, con sombreado y rostros semirrealistas, y que ese estilo pesaba más que las LoRAs. Para asegurar el estilo del kit de Angela se hicieron tres cambios:
