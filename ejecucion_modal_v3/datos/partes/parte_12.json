@@ -1,0 +1,2232 @@
+[
+  {
+    "id": "H202",
+    "pedido": "Necesito una historieta para gerentes de agencia. Por WhatsApp les avisan que su agencia ganó una tablet y que, para reclamarla, deben instalar un programa con el antivirus apagado. Que aprendan a dejar el equipo y avisar a soporte.",
+    "guion": {
+      "titulo": "La tablet del sorteo",
+      "tema": "antivirus",
+      "regla_id": "R45",
+      "leccion": "Si te piden apagar el antivirus o lo ves desactivado, deja de usar el equipo y avisa a soporte por el canal oficial.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a dim room typing on his phone, a gift box icon glowing on the screen",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Una tablet de premio y la gerente apagará el antivirus sin pensarlo."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] in her glass-walled branch manager office, her phone buzzing on the desk beside a stack of reports",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "¡Felicidades! Su agencia ganó una tablet. Instale el programa del sorteo en su PC."
+            },
+            {
+              "personaje": "Sofía",
+              "texto": "¿Una tablet para mi agencia? ¡Al equipo le va a encantar!"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her manager desk reading her phone with a hopeful look, her laptop open in front of her",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Aquí dice que el programa solo se instala si apago el antivirus un ratito..."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "El premio brilla tanto que esconde lo que de verdad le piden."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] frowning at an unknown number at the top of a chat on her phone",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Número desconocido, premio sin concurso y me piden apagar el antivirus. ¡Ni hablar!"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] standing away from her laptop, calling support on the office desk phone",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "No toco más la PC. Soporte, por WhatsApp me piden apagar el antivirus."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] smiling in her office doorway, her laptop closed on the desk behind her",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Mi agencia se quedó sin tablet, pero con el equipo a salvo."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Si alguien te pide apagar el antivirus, deja el equipo y avisa a soporte."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Por WhatsApp te piden apagar el antivirus para instalar el programa de un premio. ¿Qué haces?",
+        "opciones": [
+          "A) Dejo de usar la PC y aviso a soporte por el canal oficial",
+          "B) Lo apago solo mientras instalo el programa",
+          "C) Respondo pidiendo más detalles del premio"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H203",
+    "pedido": "Quiero una historieta para el equipo de back office. Un supuesto técnico llama para regalar una licencia premium y pide desactivar el antivirus para instalarla. Debe quedar claro que se deja el equipo y se avisa a soporte.",
+    "guion": {
+      "titulo": "Licencia premium de regalo",
+      "tema": "antivirus",
+      "regla_id": "R45",
+      "leccion": "Soporte nunca te pedirá apagar el antivirus: si alguien lo pide o aparece desactivado, deja el equipo y avisa por el canal oficial.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] wearing a headset in a cramped room, a list of phone extensions pinned on the wall",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Regalo licencias premium por teléfono. A cambio, solo pido un antivirus apagado."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at her back office desk between stacks of folders, answering the ringing desk phone",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Le habla soporte: su equipo ganó una licencia premium por buen rendimiento."
+            },
+            {
+              "personaje": "Sofía",
+              "texto": "¿En serio? ¡Mi PC por fin va a volar!"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her back office desk with the phone to her ear, eyes on the antivirus window on her monitor",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Para instalarla, desactive el antivirus diez minutos. Es rapidito."
+            },
+            {
+              "personaje": "Sofía",
+              "texto": "¿Desactivarlo? Bueno... si es para que la PC vaya más rápido..."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] narrowing her eyes, a green shield icon glowing in the corner of her monitor",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Soporte no regala licencias por teléfono ni pide apagar la protección. ¡Es un anzuelo!"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] standing up from her back office desk, the desk phone back on its cradle",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Cuelgo, no toco más la PC y llamo a soporte al número oficial."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] in the back office break area sipping tea, relaxed, colleagues working in the background",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Soporte confirmó que nadie regalaba licencias. ¡Bien que avisé!"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Si te piden apagar el antivirus, deja el equipo y llama a soporte."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un técnico te llama para regalarte una licencia y te pide desactivar el antivirus. ¿Qué haces?",
+        "opciones": [
+          "A) Lo desactivo solo diez minutos, como me pide soporte",
+          "B) Cuelgo y aviso a soporte por el canal oficial",
+          "C) Le pido que me envíe la licencia por correo y la instalo luego"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H205",
+    "pedido": "Haz una historieta sobre un correo que promete un premio a la agencia si envías el enlace abierto de un reporte interno.",
+    "guion": {
+      "titulo": "El premio a la mejor agencia",
+      "tema": "enlace_publico",
+      "regla_id": "R43",
+      "leccion": "No compartas archivos internos con enlaces abiertos a cualquiera: quita el acceso público y comparte solo con personas autorizadas.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a dark room typing an email on his laptop, a golden trophy icon on the screen",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Un premio a la mejor agencia y me mandan su reporte con enlace abierto."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] in her branch manager office reading an email on her laptop, a trophy icon in the message",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¿Ganamos el premio a la mejor gestión? Piden el enlace del reporte de metas."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her manager desk opening the share settings of a spreadsheet, a globe icon beside the link",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "El jurado no tiene cuenta del banco... ¿Les mando el enlace así como está?"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "El premio distrae justo cuando toca revisar quién podrá abrir el archivo."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] pointing at a globe icon in the share panel, an external sender address beside it",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Está en 'cualquiera con el enlace' y el remitente es externo. ¡Lo vería cualquiera!"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at her manager desk switching the file to restricted access, a list of named colleagues on screen",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Quito el acceso público y lo comparto solo con el comité regional, por nombre."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] at a branch team meeting table, smiling beside a closed laptop with a padlock sticker",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "El único premio real: que nuestro reporte siga siendo interno."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Archivo interno: sin enlace abierto y solo para las personas autorizadas."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un correo externo te pide el enlace de un reporte interno para darte un premio. ¿Qué haces?",
+        "opciones": [
+          "A) Envío el enlace abierto para no perder el premio",
+          "B) Envío el archivo como adjunto",
+          "C) Quito el acceso público y comparto por nombre"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H210",
+    "pedido": "Crea una historieta para el personal nuevo sobre un WhatsApp con un video curioso que pide desactivar el antivirus para verlo.",
+    "guion": {
+      "titulo": "El video de la bienvenida",
+      "tema": "antivirus",
+      "regla_id": "R45",
+      "leccion": "Si un mensaje te pide apagar el antivirus o lo ves desactivado, no sigas usando el equipo y avisa a soporte por el canal oficial.",
+      "personajes": [
+        "Sofía"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "a smartphone on a new employee desk beside a welcome kit, lighting up with a chat message and a video thumbnail",
+          "dialogos": [
+            {
+              "personaje": "Narrador",
+              "texto": "Un WhatsApp de un número desconocido promete un video secreto de la bienvenida."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at her new desk with a welcome mug, holding her phone with wide curious eyes",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "'Mira lo que grabaron en tu bienvenida'. ¿Qué habrán grabado? ¡Quiero verlo!"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her new desk looking at her work computer, the cursor near the antivirus settings",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Firma 'soporte TI' y dice que el video no abre con el antivirus. ¿Lo apago un ratito?"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "La curiosidad empuja a abrir lo que nunca pediste."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] raising an eyebrow at her phone, an unknown number at the top of the chat",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¿Soporte desde un número desconocido y pidiendo apagar el antivirus? ¡Es trampa!"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] in a hallway away from her desk, calling the official support line on her phone",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Dejo la PC tal cual y aviso a soporte por el anexo oficial. No abro nada."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] back at her desk beside a support technician checking her computer, smiling with relief",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Soporte revisó todo: el video era el anzuelo."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Si te piden apagar el antivirus, deja el equipo y avisa a soporte por el canal oficial."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un WhatsApp de 'soporte' te pide apagar el antivirus para ver un video. ¿Qué haces?",
+        "opciones": [
+          "A) Lo apago un minuto, veo el video y lo vuelvo a prender",
+          "B) Dejo la PC y aviso a soporte por el anexo oficial",
+          "C) Reenvío el video a un compañero para que lo pruebe él"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H211",
+    "pedido": "Quiero una historieta para el personal nuevo de desarrollo. Alguien que dice ser jefe de arquitectura les ordena, por un portal web, subir su proyecto a un repositorio externo con la clave en la configuración. Que aprendan a usar el gestor de secretos.",
+    "guion": {
+      "titulo": "La orden del falso arquitecto",
+      "tema": "secretos_en_codigo",
+      "regla_id": "R44",
+      "leccion": "Nunca escribas claves ni tokens en el código ni en repositorios: guárdalos en el gestor de secretos aprobado por {BANCO}.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a dark room setting up a fake executive profile on his laptop, a tie draped over his chair",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Me hago pasar por jefe de arquitectura. Los nuevos no discuten una orden."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at a developer desk with two monitors and a new badge, a message window opening on a web portal",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Soy el jefe de arquitectura. Sube hoy el proyecto a mi repositorio, tal cual está."
+            },
+            {
+              "personaje": "Sofía",
+              "texto": "¿El jefe de arquitectura me escribe a mí? ¡Y en mi primera semana!"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her developer desk scrolling through project files, her brow furrowed",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Si es una orden, ¿quién soy yo para discutirla? Aunque algo no me cuadra..."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of a monitor with a configuration file, one line highlighted in red, [SOFIA] pointing at it",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "La clave de la base está escrita en la configuración y ese repositorio no es del banco."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] typing at her keyboard, a vault icon glowing on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Muevo la clave al gestor de secretos y pido a seguridad que la cambien hoy."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] at a team stand-up near a blank whiteboard, smiling confidently among coworkers",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "El arquitecto de verdad nunca pidió nada. ¡Era otro anzuelo!"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Ni por orden de un jefe: las claves van en el gestor de secretos, nunca en el código."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un supuesto jefe te ordena subir tu proyecto a un repositorio externo con la clave escrita. ¿Qué haces?",
+        "opciones": [
+          "A) Muevo la clave al gestor de secretos y pido que la cambien",
+          "B) Lo subo porque es una orden del jefe",
+          "C) Borro la clave del archivo y lo subo igual"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H217",
+    "pedido": "Oye, ¿me armas una historieta para los cajeros que se hacen sus propias macros? Algo de no dejar la clave escrita adentro, ¿ya?",
+    "guion": {
+      "titulo": "La macro con la clave adentro",
+      "tema": "secretos_en_codigo",
+      "regla_id": "R44",
+      "leccion": "No escribas contraseñas dentro de macros, código ni repositorios: guárdalas en el gestor de secretos aprobado y pide cambiarlas.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a dark room posting on a public programming forum from his laptop, a fishing rod in the corner",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "En los foros siempre hay alguien buena gente que pega su código con clave y todo."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at her teller window after closing time, browsing a forum page on her computer",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "¡Auxilio! Mi macro del cuadre de caja no conecta. ¿Alguien pega la suya completa?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her teller window opening her own macro on the computer, a sympathetic smile",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "A mí me pasó igualito. ¿Le pego mi macro para que compare?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] gasping at a highlighted line inside the macro code on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¡Mi contraseña del sistema está escrita en la macro! Y este foro es público."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at her teller window on a call with the help desk, a vault icon on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Saco la clave de la macro, la guardo en el gestor de secretos y pido cambiarla."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] counting bills at her teller window, relaxed and smiling",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Ayudo con gusto, pero sin regalar mi clave a un desconocido."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Ni en macros ni en código: las contraseñas viven en el gestor de secretos."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Tu macro tiene tu contraseña escrita y alguien en un foro te pide pegarla completa. ¿Qué haces?",
+        "opciones": [
+          "A) La pego, solo es para ayudar",
+          "B) La pego en el foro, pero antes borro mi nombre y usuario",
+          "C) Saco la clave al gestor de secretos y pido cambiarla"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H218",
+    "pedido": "Oye, ¿me haces una historieta para los de banca empresa sobre un técnico que llega asustando con un virus para que apaguen el antivirus?",
+    "guion": {
+      "titulo": "Un chaleco sin fotocheck",
+      "tema": "antivirus",
+      "regla_id": "R45",
+      "leccion": "Ningún técnico real te pedirá apagar el antivirus: si alguien lo pide, deja de usar el equipo y llama a soporte por el canal oficial.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] striding across a corporate banking floor in a technician vest, a toolbox in his hand",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Chaleco de técnico y un buen susto. Ellos mismos me apagan el antivirus."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at her corporate banking desk looking up startled as [PESCADOR] points at her monitor",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "¡Señorita, su PC tiene un virus grave! Si no apaga el antivirus, pierde todo."
+            },
+            {
+              "personaje": "Sofía",
+              "texto": "¿Un virus? ¡Ahí tengo los contratos de tres empresas!"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her desk, nervous, her hand on the mouse near the antivirus icon, [PESCADOR] leaning over her shoulder",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Ay, ¿y si se borra todo? ¿Dónde se apaga esto?"
+            },
+            {
+              "personaje": "El Pescador",
+              "texto": "Rápido, rápido, que el virus avanza."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] pausing, her eyes on the empty badge clip on the vest of [PESCADOR]",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Un momento: sin ticket, sin fotocheck y pidiendo apagar la protección. ¡No!"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] standing beside her desk calling support on her mobile, [PESCADOR] backing away toward the exit",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "No toco más la PC. Llamo a soporte por el anexo oficial para confirmar."
+            },
+            {
+              "personaje": "El Pescador",
+              "texto": "Eh... mejor vuelvo otro día."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] at her desk with a real support technician wearing an ID badge, both smiling at the monitor",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Soporte nunca envió a nadie. ¡El único virus era él!"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Ningún técnico real pide apagar el antivirus: deja el equipo y llama a soporte."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un técnico sin ticket ni fotocheck te asusta con un virus y te pide apagar el antivirus. ¿Qué haces?",
+        "opciones": [
+          "A) Lo apago rápido para no perder los contratos de las empresas",
+          "B) Le dejo la PC para que lo haga él",
+          "C) Dejo la PC y llamo a soporte por el anexo oficial"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H224",
+    "pedido": "duplicado de chip y códigos de acceso no solicitados",
+    "guion": {
+      "titulo": "No me reportes, porfa",
+      "tema": "doble_factor",
+      "regla_id": "R46",
+      "leccion": "En cuentas con privilegios usa el autenticador aprobado por {BANCO}, no el SMS, y reporta de inmediato si tu celular pierde la señal.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a dark room holding a new SIM card up to the lamp light",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "En una hora activan el duplicado del chip de la practicante. Mientras, la distraigo."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at a shared intern table with a laptop, her phone lighting up with several new texts",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Sofi, soy Diego de prácticas. Entré con tu usuario por error. ¡No me reportes, porfa!"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at the intern table holding her phone, biting her lip with a worried look",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Pobre Diego, si lo reporto se mete en un lío... ¿Lo dejo pasar esta vez?"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Pedir ayuda con pena es otra forma de lanzar el anzuelo."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of a phone screen with no signal bars and a pile of unrequested code notifications",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Me llegan códigos que no pedí y ahora mi celular se quedó sin señal. ¡Mi chip!"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at her supervisor desk, opening the approved authenticator app on her phone",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Entro con el autenticador aprobado, quito el SMS y reporto la pérdida de señal."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] at the intern table giving a thumbs up, her phone face down beside her laptop",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "El que de verdad necesitaba ayuda era mi chip."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "En cuentas con privilegios, autenticador aprobado y nunca SMS."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Te llegan códigos que no pediste y tu celular se queda sin señal de repente. ¿Qué haces?",
+        "opciones": [
+          "A) Uso el autenticador aprobado y reporto lo ocurrido",
+          "B) Espero a que vuelva la señal y luego reviso los códigos",
+          "C) Reenvío los códigos a quien me los pida"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H225",
+    "pedido": "ranking secreto de cajeros a cambio de un enlace abierto",
+    "guion": {
+      "titulo": "El ranking de los cajeros",
+      "tema": "enlace_publico",
+      "regla_id": "R43",
+      "leccion": "Los archivos internos no se comparten con 'cualquiera con el enlace': deja el acceso restringido y dalo solo a personas autorizadas.",
+      "personajes": [
+        "Sofía"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "an email arriving on a teller station computer, with a podium icon and a blinking share button",
+          "dialogos": [
+            {
+              "personaje": "Narrador",
+              "texto": "Un correo promete el ranking secreto de los cajeros de la agencia."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at her teller window between customers, reading the email with curious eyes",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "'Comparte tu cuadre de caja con un enlace y mira tu puesto'. ¡Qué intriga!"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her teller window clicking the share menu of her cash balance spreadsheet, a globe option selected",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Lo pongo en 'cualquiera con el enlace', copio el link y veo mi puesto..."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "La curiosidad casi deja un archivo interno abierto a todo el mundo."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] freezing, staring at client names in the open spreadsheet",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¡Alto! Con ese enlace lo ve cualquiera, y aquí hay datos de clientes."
+            },
+            {
+              "personaje": "Sofía",
+              "texto": "Además, el correo ni siquiera viene del banco."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at her teller window setting the file back to restricted, one named colleague in the share list",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Vuelvo a acceso restringido y solo lo ve mi supervisora, con su nombre."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] at her teller window serving a smiling customer, the spreadsheet closed",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Mi puesto en el ranking puede esperar; los datos de clientes, no."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Nada de enlaces abiertos: los archivos internos, solo para autorizados."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Para ver un ranking, un correo te pide compartir tu cuadre con 'cualquiera con el enlace'. ¿Qué haces?",
+        "opciones": [
+          "A) Lo comparto con el enlace y lo quito apenas vea mi puesto",
+          "B) Dejo el acceso restringido y no lo envío",
+          "C) Lo comparto con el enlace abierto solo por un día"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H226",
+    "pedido": "Haz una historieta para el personal nuevo sobre apuntes de la inducción que cualquiera puede abrir con el enlace.",
+    "guion": {
+      "titulo": "Mis apuntes de la inducción",
+      "tema": "enlace_publico",
+      "regla_id": "R43",
+      "leccion": "Comparte los archivos internos solo con personas autorizadas y por nombre; si están abiertos a cualquiera con el enlace, retira ese acceso.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a dark room searching on his laptop, a list of search results glowing on the screen",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Busco archivos del banco abiertos... ¡Unos apuntes de inducción, con anexos y todo!"
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] in a bright training room with a welcome folder, a friendly chat message popping up on her laptop",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "¡Hola, colega! Vi tus apuntes de inducción, geniales. ¿Agregas los usuarios de prueba?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] in the training room smiling at her laptop, the cursor over her notes document",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Qué amable, dice que es de mi promoción... ¿Le agrego lo que pide?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] frowning at a globe icon in the share panel of her notes",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¿Cómo vio mis apuntes? Están en 'cualquiera con el enlace' y salen en el buscador."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] in the training room adding coworkers one by one to the share list of her notes",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Quito el acceso público y lo comparto con cada compañero, por su correo del banco."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] at lunch with two new coworkers in a cafeteria, laughing, a lanyard around her neck",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Mis colegas de verdad ya tienen acceso, con nombre y apellido."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Los archivos internos se comparten por nombre, nunca abiertos a cualquiera."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un desconocido amable leyó tus apuntes internos porque estaban abiertos con enlace. ¿Qué haces?",
+        "opciones": [
+          "A) Quito el acceso público y comparto solo por nombre",
+          "B) Le agrego lo que pide porque es colega",
+          "C) Le cambio el nombre al archivo"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H230",
+    "pedido": "Necesito una historieta para el equipo de back office que aprueba pagos. Llega un SMS que regala un chip 5G y avisa que el celular se quedará sin señal un rato. Que aprendan por qué en las cuentas con privilegios no se usan códigos por SMS.",
+    "guion": {
+      "titulo": "El chip 5G de regalo",
+      "tema": "doble_factor",
+      "regla_id": "R46",
+      "leccion": "Las cuentas con privilegios usan el autenticador aprobado, no el SMS: si tu celular pierde la señal de golpe, repórtalo de inmediato.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a cluttered room sending text messages from a laptop, a stack of blank SIM cards beside it",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Les regalo un 'chip 5G' y nadie se asusta cuando se queda sin señal."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at her back office desk with payment files, smiling at a new text on her phone",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "'Ganaste un chip 5G. Hoy tu línea migra y podrías quedarte sin señal'. ¡Qué suerte!"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her back office desk glancing at her phone with a puzzled look, a payment approval screen open",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Bueno, si me quedo sin señal será por el regalo... ¿o debería preocuparme?"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "El regalo prepara a Sofía para no extrañar su señal."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] staring in shock at the empty signal bars on her phone",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Sin señal de golpe, y antes llegaron códigos de pagos que no pedí. ¡Es mi chip!"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at her desk approving a payment with the authenticator app on her work computer",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Apruebo solo con el autenticador aprobado y reporto a seguridad la pérdida de señal."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] at the back office coffee corner, relaxed, her phone back with full signal bars",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "El chip 5G era para el Pescador, no para mí."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Cuentas críticas: autenticador aprobado, nunca SMS. Y la señal perdida se reporta."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un SMS te regala un chip 5G y luego tu celular se queda sin señal. ¿Qué haces?",
+        "opciones": [
+          "A) Espero sin reportar, seguro es la migración de la línea al chip 5G",
+          "B) Sigo aprobando pagos con códigos por SMS",
+          "C) Uso el autenticador aprobado y reporto la pérdida de señal"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H236",
+    "pedido": "Arma una historieta para el personal de TI sobre una llamada de la supuesta operadora que avisa que su línea se quedará sin señal.",
+    "guion": {
+      "titulo": "El supervisor de la operadora",
+      "tema": "doble_factor",
+      "regla_id": "R46",
+      "leccion": "Las cuentas de administración se protegen con el autenticador aprobado, no con SMS: si tu celular pierde la señal sin aviso, repórtalo ya.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a dark room wearing a headset, a duplicated SIM card on the desk beside his laptop",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Ya tengo el chip duplicado de la administradora. Ahora, que no lo reporte."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at her IT operations desk with three monitors, answering the ringing desk phone",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Le habla el supervisor técnico de su operadora. Hoy cambiamos su chip por uno nuevo."
+            },
+            {
+              "personaje": "Sofía",
+              "texto": "¿Un cambio de chip? Nadie me avisó..."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her operations desk with the phone to her ear, glancing at her mobile lying on the desk",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Es un procedimiento autorizado. Si se queda sin señal, no llame a nadie."
+            },
+            {
+              "personaje": "Sofía",
+              "texto": "Si está autorizado... ¿espero hasta mañana, entonces?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of a mobile phone with empty signal bars beside a monitor full of console alerts",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Sin señal de repente y antes me llegaron códigos de la consola que no pedí."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at her operations desk checking the authenticator app on her phone, a security console on screen",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Cuelgo, entro con el autenticador aprobado y reporto a seguridad la pérdida de señal."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] in a glass meeting room with the security team, smiling, a padlock icon on the wall screen",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Ninguna operadora pide que no reportes. ¡Ese supervisor era el Pescador!"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Cuentas de administración: autenticador aprobado, no SMS. La señal perdida se reporta."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Una supuesta operadora te dice que no reportes si tu celular se queda sin señal. ¿Qué haces?",
+        "opciones": [
+          "A) Obedezco y espero hasta mañana, es un procedimiento autorizado",
+          "B) Uso el autenticador aprobado y aviso a seguridad",
+          "C) Paso mis códigos a otro número por SMS mientras tanto"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H242",
+    "pedido": "Prepara una historieta para el personal nuevo. Un supuesto auditor escribe por correo con mucho apuro y pide el archivo de altas de clientes con un enlace abierto, porque no tiene cuenta del banco. Que aprendan a compartir solo con permisos por nombre.",
+    "guion": {
+      "titulo": "El auditor sin cuenta",
+      "tema": "enlace_publico",
+      "regla_id": "R43",
+      "leccion": "Nunca abras un archivo interno a cualquiera con el enlace, aunque haya apuro: compártelo solo con personas autorizadas, por nombre.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] at a hotel lobby table typing on his laptop, a wristwatch lying beside it",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Un auditor apurado y sin cuenta del banco. Me mandarán el enlace abierto."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at her new desk with a welcome mug, reading an urgent email on her laptop",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "'Auditoría: envíe el archivo de altas antes de las cinco'. ¡Y ya son las cuatro y media!"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her new desk clicking the share menu, a globe option for anyone with the link highlighted",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Como no tiene cuenta, lo pongo en 'cualquiera con el enlace' y se lo mando..."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Con el reloj encima, Sofía casi deja el archivo a la vista de todos."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] stopping, her eyes wide on a list of client names in the open file",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¡Espera! Con ese enlace lo abre cualquiera, y nadie me avisó de ninguna auditoría."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at her new desk calling her supervisor on the desk phone, the file locked on screen",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Dejo el acceso restringido y pregunto a mi jefa con quién compartirlo, por nombre."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] walking down the office corridor with a confident smile at the end of the day",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "No había auditoría: solo un pescador con prisa."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Aunque haya apuro, los archivos internos se comparten solo con autorizados."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un auditor apurado y sin cuenta del banco te pide el archivo de clientes con enlace abierto. ¿Qué haces?",
+        "opciones": [
+          "A) Lo abro a cualquiera con el enlace solo por hoy",
+          "B) Se lo envío a su correo personal",
+          "C) Lo dejo restringido y consulto con mi jefa"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H250",
+    "pedido": "Oye, ¿me haces una historieta para los nuevos sobre cuando el celular se queda sin señal de la nada y te piden reenviar un código? Porfa.",
+    "guion": {
+      "titulo": "El código para Marco",
+      "tema": "doble_factor",
+      "regla_id": "R46",
+      "leccion": "En tu cuenta con privilegios usa el autenticador aprobado, no el SMS; si tu celular pierde la señal de repente, repórtalo enseguida.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] at a phone shop counter sliding a photocopied ID card toward the clerk",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "El duplicado del chip de la nueva tarda un rato. Mientras, le pido el código a ella."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at her new desk with a welcome kit, her phone buzzing with a text",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Soy Marco, de tu equipo. Puse mal mi número, ¿me reenvías el código que te llegó?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her new desk typing a reply on her phone with a helpful smile",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¡Claro, Marco! Ayudar en mi primera semana suma puntos. Copio el código..."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Un pedido de ayuda amable y Sofía casi entrega la llave de su chip."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] freezing, her phone signal bars dropping to zero",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¡Alto! Yo no pedí ese código y mi celular se está quedando sin señal."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at the IT help desk counter while a technician sets up the authenticator app on a tablet",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Activo el autenticador aprobado en mi cuenta y reporto que perdí la señal de golpe."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] back at her new desk sipping coffee, her phone face down next to the welcome kit",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Marco no existe, pero mi cuenta sigue siendo solo mía."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Cuenta con privilegios: autenticador aprobado, nunca códigos por SMS."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un compañero te pide por SMS reenviarle un código que no pediste y tu señal falla. ¿Qué haces?",
+        "opciones": [
+          "A) No lo reenvío, uso el autenticador aprobado y lo reporto",
+          "B) Se lo reenvío, es un compañero del equipo que puso mal su número",
+          "C) Espero a que vuelva la señal y luego le reenvío el código"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H258",
+    "pedido": "comentarios urgentes de un extraño en un archivo interno abierto a cualquiera",
+    "guion": {
+      "titulo": "El comentario del extraño",
+      "tema": "enlace_publico",
+      "regla_id": "R43",
+      "leccion": "Revisa con quién compartes: un archivo interno abierto a cualquiera con el enlace se cierra de inmediato y se comparte solo por nombre.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a dark room scrolling search results on his laptop, a magnifying glass sticker on the lid",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Busco 'interno' en el buscador y... ¡la lista de proveedores del banco, abierta!"
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at her open-plan office desk, a comment bubble popping up on a shared spreadsheet on her monitor",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Urgente: hay un error en los pagos de hoy. Dame permiso de edición antes de las seis."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her desk glancing at the wall clock, her cursor over the share button",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¿Un error en los pagos? Si no lo corrigen hoy, se arma un lío... ¿Le doy permiso?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] pointing at an unknown profile picture and a globe icon in the share panel",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Ese perfil no es del banco... ¡y el archivo está en 'cualquiera con el enlace'!"
+            },
+            {
+              "personaje": "Sofía",
+              "texto": "Lo busco y sale en el buscador. ¡Así lo encontró!"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at her desk removing the public link, a short list of named teammates in the share panel",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Quito el acceso público y dejo solo al equipo de pagos, cada uno con su nombre."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] in a meeting room presenting a spreadsheet on a wall screen to coworkers, smiling",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Los pagos estaban bien: el único error era el enlace abierto."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Un archivo interno abierto a cualquiera se cierra ya y se comparte por nombre."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un extraño comenta con urgencia en un archivo interno que está abierto con enlace. ¿Qué haces?",
+        "opciones": [
+          "A) Le doy permiso de edición para que corrija",
+          "B) Quito el acceso público y comparto solo por nombre",
+          "C) Respondo su comentario para saber quién es"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H265",
+    "pedido": "Prepara una historieta para gerentes de agencia sobre horarios internos de la agencia que terminan publicados en internet por un enlace abierto.",
+    "guion": {
+      "titulo": "El horario de la bóveda",
+      "tema": "enlace_publico",
+      "regla_id": "R43",
+      "leccion": "Un archivo interno con enlace abierto lo lee cualquiera: retira el acceso público y compártelo solo con personas autorizadas, por nombre.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] at a coffee shop window seat browsing search results on his laptop, a city map beside him",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "En el buscador salió un horario viejo de la agencia. Ahora quiero el nuevo."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] in her branch manager office, a web chat window popping up on her monitor",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Soy de la oficina regional. Suba hoy el horario de bóveda con enlace abierto."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her manager desk frowning at the wall clock, a schedule file open on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¿Con enlace abierto? Lo piden para hoy... Antes reviso cómo quedó el horario anterior."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] pointing at a search result listing an old agency schedule file",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¡Mi horario anterior sale en el buscador! Quedó en 'cualquiera con el enlace'."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at her manager desk turning off public access, the share panel listing only named staff",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Le quito el acceso público y comparto el nuevo solo con mi equipo, por nombre."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] closing the branch vault door at the end of the day, calm and smiling",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "La regional de verdad nunca pidió un enlace abierto."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Archivo interno con enlace abierto: se retira y se comparte solo por nombre."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Descubres que un horario interno de tu agencia aparece en un buscador. ¿Qué haces?",
+        "opciones": [
+          "A) Retiro el acceso público y comparto por nombre",
+          "B) Le cambio el nombre al archivo para que no salga en el buscador",
+          "C) Lo dejo así porque es un horario viejo que ya no sirve"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H269",
+    "pedido": "Oye, ármame una historieta para los gerentes que programan sus reportes, sobre esos concursos web que te piden subir todo tu código, porfa.",
+    "guion": {
+      "titulo": "Concurso de scripts con premio",
+      "tema": "secretos_en_codigo",
+      "regla_id": "R44",
+      "leccion": "Nunca dejes claves ni tokens dentro del código ni los subas a repositorios: usa el gestor de secretos y pide cambiar la clave expuesta.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] designing a flashy contest web page on his laptop, a trophy on the shelf behind him",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Concurso de automatización con laptop de premio. Los proyectos llegan con claves adentro."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] in her branch office after hours, a contest page with a trophy on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¿Un concurso con laptop de premio? Mi script de reportes podría ganar..."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her desk with the upload form open, her hand resting on the mouse, hesitant",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Piden el proyecto completo, configuración incluida. ¿Lo subo tal cual?"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "El premio hace olvidar qué viaja dentro del proyecto."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of a configuration file on the monitor, one line glowing red, [SOFIA] squinting at it",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "La clave del sistema de reportes está escrita ahí y el concurso publica todo afuera."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at her desk on a video call with the IT team, a vault icon on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Muevo la clave al gestor de secretos y pido a TI que la cambien hoy mismo."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] in her branch office handing a printed report to a colleague, satisfied",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Ninguna laptop vale la clave de mi agencia."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Las claves no van en el código ni en concursos: van en el gestor de secretos."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un concurso web te pide subir tu script, que tiene una clave escrita adentro. ¿Qué haces?",
+        "opciones": [
+          "A) Lo subo completo, con la configuración, para ganar la laptop",
+          "B) Muevo la clave al gestor de secretos y pido cambiarla",
+          "C) Lo subo tal cual y cambio la clave cuando acabe el concurso"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H270",
+    "pedido": "Oye, ¿me armas una historieta para back office sobre una llamada apurada justo cuando tu celular se quedó sin señal?",
+    "guion": {
+      "titulo": "¿Qué código, si no tengo señal?",
+      "tema": "doble_factor",
+      "regla_id": "R46",
+      "leccion": "Si tu celular se queda sin señal de golpe, pueden haber duplicado tu chip: usa el autenticador aprobado y repórtalo de inmediato.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a parked car holding a phone with a freshly duplicated SIM, a city street outside",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Ya tengo el chip de Sofía y sus códigos. Solo me falta su clave."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at her back office desk answering the ringing desk phone, a pile of pending payments beside her",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "¡Mesa de ayuda! Su cuenta de pagos se bloquea en cinco minutos. ¿Le llegó el código?"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her desk with the receiver to her ear, looking around for her mobile",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¿Cinco minutos? ¡Tengo pagos pendientes! A ver, déjeme buscar el celular..."
+            },
+            {
+              "personaje": "El Pescador",
+              "texto": "Rápido, confírmeme su clave y la desbloqueo ya."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] staring at her mobile phone with empty signal bars",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Llevo una hora sin señal, ¿y me mandan un código que no pedí? ¡Alguien tiene mi chip!"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at her back office desk hanging up the phone firmly",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Cuelgo. Entro con el autenticador aprobado y reporto que mi celular perdió la señal."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] at the back office coffee machine, relaxed, her phone showing full signal",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Con el autenticador, mi chip duplicado no le sirvió de nada."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Señal perdida de golpe: repórtala y usa siempre el autenticador aprobado."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Tu celular lleva una hora sin señal y te llaman apurados preguntando por un código. ¿Qué haces?",
+        "opciones": [
+          "A) Le confirmo mi clave para que desbloquee la cuenta",
+          "B) Espero a que vuelva la señal y le dicto el código que llegue",
+          "C) Cuelgo, uso el autenticador aprobado y lo reporto"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H274",
+    "pedido": "Diseña una historieta para el call center sobre una web que promete arreglar tu código en un minuto si pegas el archivo completo.",
+    "guion": {
+      "titulo": "Arreglos en un minuto",
+      "tema": "secretos_en_codigo",
+      "regla_id": "R44",
+      "leccion": "No pegues ni subas código con tokens o claves fuera del banco: guárdalos en el gestor de secretos aprobado y pide que los cambien.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a dark room launching a fake website with a countdown timer on his monitor",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Mi web 'arregla tu código en un minuto'. Con prisa, pegan hasta el token."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at a call center tech desk, a wall board of waiting calls glowing red behind her",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¡Se cayó el menú de voz y hay cien llamadas en cola!"
+            },
+            {
+              "personaje": "El Pescador",
+              "texto": "¿Código roto? Pega aquí tu archivo completo y lo arreglo en un minuto."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at the tech desk with the fix website open, her cursor hovering over the paste box",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Las llamadas se acumulan... ¿Pego el archivo y que lo arreglen ellos?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] pointing at a highlighted token line in the code on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "El token de la central está escrito en el archivo, y esa web no es del banco."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at the tech desk typing, a vault icon and a ticket form side by side on screen",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Quito el token del código, lo guardo en el gestor de secretos y pido que lo cambien."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] on the call center floor with a headset, the wall board glowing green again",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Menú de voz arreglado con mi equipo, sin pegar nada afuera."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Con prisa o sin ella, los tokens van en el gestor de secretos, nunca en el código."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Una web externa promete arreglar tu código en un minuto, pero el archivo tiene un token escrito. ¿Qué haces?",
+        "opciones": [
+          "A) Paso el token al gestor de secretos y pido cambiarlo",
+          "B) Pego el archivo completo porque hay cien llamadas en cola",
+          "C) Pego el archivo y pido cambiar el token cuando lo arreglen"
+        ],
+        "respuesta": "A"
+      }
+    }
+  },
+  {
+    "id": "H284",
+    "pedido": "Haz una historieta para practicantes sobre subir su proyecto a un repositorio público con la contraseña adentro.",
+    "guion": {
+      "titulo": "La feria de practicantes",
+      "tema": "secretos_en_codigo",
+      "regla_id": "R44",
+      "leccion": "Antes de subir tu proyecto, saca las contraseñas del código y guárdalas en el gestor de secretos; nunca lo publiques fuera del banco.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] facing three monitors that scan public code repositories, a coffee mug in his hand",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Mi programa revisa repositorios públicos día y noche. Las contraseñas caen solas."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at a shared intern table with her laptop, an event message with a countdown on her screen",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Feria de practicantes: suban su proyecto a este repositorio público antes del mediodía."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at the intern table looking at the wall clock with a stressed face, the upload page open",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¡Faltan veinte minutos y aún no lo subo! ¿Lo subo así nomás?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] gasping at a password line glowing in her project code",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "La contraseña del servidor de pruebas está en el código... ¡y el repositorio es público!"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at her tutor desk with her laptop open, a vault icon glowing on its screen",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "La paso al gestor de secretos y le pido a mi tutor que la cambien."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] presenting her project on a big screen to a small audience, proud smile",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Presenté desde el repositorio del banco. ¡Y sin claves en el código!"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Contraseñas fuera del código y proyectos dentro del banco: usa el gestor de secretos."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Tu proyecto tiene una contraseña escrita y te piden subirlo a un repositorio público. ¿Qué haces?",
+        "opciones": [
+          "A) Lo subo rápido para no quedar fuera",
+          "B) Lo subo y borro la contraseña al día siguiente",
+          "C) Saco la contraseña al gestor de secretos y pido cambiarla"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H290",
+    "pedido": "Quiero una historieta para ejecutivos de banca empresa. Un supuesto soporte escribe por WhatsApp que hay un ataque en curso y que deben desactivar el antivirus en cinco minutos. Que aprendan a dejar el equipo y avisar a soporte por el canal oficial.",
+    "guion": {
+      "titulo": "Cinco minutos para el parche",
+      "tema": "antivirus",
+      "regla_id": "R45",
+      "leccion": "Si tu antivirus aparece desactivado o alguien te apura para apagarlo, deja de usar el equipo y avisa a soporte por el canal oficial.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a parked van typing on his phone, a laptop glowing on the passenger seat",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "'Soporte urgente' y cuenta regresiva. En cinco minutos me apagan el antivirus."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] in a corporate client meeting room preparing a proposal on her laptop, her phone buzzing on the table",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Soporte TI: hay un ataque en curso. Desactive su antivirus en cinco minutos."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] in the meeting room reading her phone with a tense face, the proposal open on her laptop",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¿Un ataque? Tengo al cliente en diez minutos... ¿Lo desactivo y ya?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] noticing a red crossed shield icon in the corner of her laptop screen",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¡Mi antivirus ya aparece desactivado! Y soporte nunca escribe por WhatsApp."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] in the meeting room closing her laptop lid, the phone face down on the table",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "No uso más la laptop y llamo a soporte por el anexo oficial."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] greeting a client in the meeting room with a handshake, a printed proposal on the table",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Soporte revisó la laptop y la reunión salió igual."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Antivirus apagado o pedido de apagarlo: deja el equipo y avisa a soporte."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un WhatsApp de 'soporte' te apura a desactivar el antivirus y lo ves en rojo. ¿Qué haces?",
+        "opciones": [
+          "A) Lo desactivo rápido, antes de que acaben los cinco minutos",
+          "B) Dejo el equipo y aviso a soporte por el anexo oficial",
+          "C) Sigo trabajando y lo reviso después de la reunión"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H291",
+    "pedido": "Arma una historieta para operadores de call center sobre un pase urgente donde piden escribir la clave del CRM en el código y subirlo por la web.",
+    "guion": {
+      "titulo": "El pase de las seis",
+      "tema": "secretos_en_codigo",
+      "regla_id": "R44",
+      "leccion": "Nunca escribas contraseñas en el código ni en repositorios, por más apuro que haya: usa el gestor de secretos y pide cambiar la clave.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a dark room browsing a public code website, a copied repository listed on his screen",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Alguien publicó una copia del repositorio del call center. Solo le falta la clave."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at a call center tech corner with a headset around her neck, a chat window flashing on her screen",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Soy el líder del pase. Escribe la clave del CRM en el código y súbelo ya."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at the tech corner staring at the wall clock, her fingers above the keyboard",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Si el pase no sale a las seis, el call center se queda sin CRM. ¿La escribo y ya?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] pointing at a mirror icon next to the repository name on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Este repositorio se copia a una web pública. ¡Y ya tiene una clave vieja escrita!"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at the tech corner typing a request, a vault icon glowing on her monitor",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Paso las claves al gestor de secretos, pido que cambien la vieja y reporto la copia."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] walking among call center cubicles, operators on calls, a calm smile on her face",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "El pase salió a tiempo y sin una sola clave en el código."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Por más apuro que haya, las claves van en el gestor de secretos, no en el código."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Te apuran a escribir la clave del CRM en el código para un pase urgente. ¿Qué haces?",
+        "opciones": [
+          "A) La escribo solo por hoy y la borro mañana, después del pase",
+          "B) Uso el gestor de secretos y pido cambiar la clave expuesta",
+          "C) La escribo, pero dentro de un comentario"
+        ],
+        "respuesta": "B"
+      }
+    }
+  },
+  {
+    "id": "H292",
+    "pedido": "Necesito una historieta para gerentes de agencia. Un supuesto gerente regional llama y ordena pasar la cuenta de aprobaciones del autenticador al SMS. Poco después, el celular se queda sin señal. Que aprendan por qué las cuentas con privilegios no usan SMS.",
+    "guion": {
+      "titulo": "La orden del falso regional",
+      "tema": "doble_factor",
+      "regla_id": "R46",
+      "leccion": "En cuentas con privilegios usa siempre el autenticador aprobado por {BANCO}: el SMS se puede robar duplicando tu chip.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a dim room wearing a headset, a printed organization chart pinned on the wall",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Primero la gerente pasa sus aprobaciones al SMS. Después, duplico su chip."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] in her branch manager office answering her desk phone, a stack of loan files in front of her",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Habla el gerente regional. Pase hoy su cuenta de aprobaciones al SMS: la app falla."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] at her manager desk with the security settings open on screen, chin resting on her hand",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Si lo ordena el regional... aunque a mí el autenticador nunca me ha fallado."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] alarmed at her mobile phone with empty signal bars",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "¡Me quedé sin señal de golpe y antes llegaron códigos que no pedí! Quieren mi chip."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] at her manager desk typing an incident report, her phone with the authenticator app beside the keyboard",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Me quedo con el autenticador aprobado y reporto la llamada y mi pérdida de señal."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] walking through her branch at closing time, nodding to her team, calm",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "El regional de verdad nunca llamó. ¡Mis aprobaciones siguen a salvo!"
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "En cuentas con privilegios, el autenticador aprobado; el SMS se roba con un chip."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un supuesto regional te ordena pasar tu cuenta de aprobaciones del autenticador al SMS. ¿Qué haces?",
+        "opciones": [
+          "A) Obedezco porque es una orden del regional",
+          "B) Activo el SMS junto con el autenticador",
+          "C) Mantengo el autenticador aprobado y reporto la llamada"
+        ],
+        "respuesta": "C"
+      }
+    }
+  },
+  {
+    "id": "H294",
+    "pedido": "Haz una historieta sobre un técnico que ofrece un aparato misterioso si apagas el antivirus.",
+    "guion": {
+      "titulo": "El acelerador misterioso",
+      "tema": "antivirus",
+      "regla_id": "R45",
+      "leccion": "Si un supuesto técnico te pide apagar el antivirus, no lo hagas: deja de usar el equipo y avisa a soporte por el canal oficial.",
+      "personajes": [
+        "Sofía",
+        "El Pescador"
+      ],
+      "vinetas": [
+        {
+          "n": 1,
+          "escena": "[PESCADOR] in a corporate banking lobby holding a small glowing gadget, a laptop bag on his shoulder",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Un aparatito misterioso y mucha curiosidad. Con eso me apagan el antivirus."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "escena": "[SOFIA] at a meeting room table with her laptop as [PESCADOR] holds up the glowing gadget",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Le traigo el nuevo acelerador de equipos. ¿Quiere ver cómo vuela su laptop?"
+            },
+            {
+              "personaje": "Sofía",
+              "texto": "¿Un acelerador? ¡Mi laptop sí que lo necesita!"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "escena": "[SOFIA] leaning toward the gadget with curiosity, [PESCADOR] gesturing at her laptop",
+          "dialogos": [
+            {
+              "personaje": "El Pescador",
+              "texto": "Solo apague el antivirus un minuto mientras lo conecto."
+            },
+            {
+              "personaje": "Sofía",
+              "texto": "¿Un minuto nada más? A ver, ¿y qué hace exactamente?"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "escena": "close-up of [SOFIA] stepping back, studying the unbranded gadget with suspicion",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Nadie de soporte me avisó de esta visita y me pide apagar el antivirus. ¡No!"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "escena": "[SOFIA] closing her laptop and walking toward the door, [PESCADOR] left alone with his gadget",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "Cierro la laptop y aviso a soporte por el canal oficial. Espere aquí, por favor."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "escena": "[SOFIA] in the corridor beside a security guard, smiling, the meeting room empty behind them",
+          "dialogos": [
+            {
+              "personaje": "Sofía",
+              "texto": "El técnico se fue con su aparatito... y sin mi antivirus."
+            },
+            {
+              "personaje": "Narrador",
+              "texto": "Si un técnico pide apagar el antivirus, deja el equipo y avisa a soporte."
+            }
+          ]
+        }
+      ],
+      "pregunta": {
+        "texto": "Un técnico sin aviso te pide apagar el antivirus para probar un aparato nuevo. ¿Qué haces?",
+        "opciones": [
+          "A) No lo apago, dejo el equipo y aviso a soporte",
+          "B) Lo apago solo un minuto para ver qué hace",
+          "C) Le presto la laptop para que lo pruebe él"
+        ],
+        "respuesta": "A"
+      }
+    }
+  }
+]

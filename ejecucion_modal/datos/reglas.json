@@ -1,0 +1,306 @@
+{
+  "descripcion": "Catálogo de reglas de ciberseguridad para el personal de {BANCO}. Cada historieta enseña una regla. Es el equivalente al manual interno del taller: el modelo afinado debe aprender estos identificadores y su contenido.",
+  "nota_referencias": "Los controles ISO/IEC 27002:2022 se citan por número y título; conviene verificarlos contra la copia de la norma del equipo. En Perú la norma de gestión equivalente es la NTP-ISO/IEC 27001:2022 (INACAL). PCI DSS v4.0.1 12.6.3.1 exige capacitación en phishing e ingeniería social para quienes manejan datos de tarjetas. La Resolución SBS N° 504-2021 regula la gestión de seguridad de la información y ciberseguridad de las entidades supervisadas.",
+  "reglas": [
+    {
+      "id": "R01",
+      "tema": "phishing",
+      "titulo": "Remitente falso",
+      "regla": "Antes de abrir un enlace o adjunto, revisa el dominio real del remitente: los atacantes usan dominios casi iguales al del banco.",
+      "senales": ["dominio con letras cambiadas o agregadas", "nombre visible distinto de la dirección real", "saludo genérico"],
+      "accion": "No abrir nada y reportar el correo con el botón de reporte.",
+      "canales": ["correo"],
+      "referencias": ["ISO/IEC 27002:2022 6.3 Concienciación, educación y formación en seguridad de la información", "PCI DSS v4.0.1 12.6.3.1", "INCIBE, kit de concienciación"]
+    },
+    {
+      "id": "R02",
+      "tema": "phishing",
+      "titulo": "Credenciales desde un enlace",
+      "regla": "Nunca ingreses tu usuario y contraseña desde un enlace recibido; entra escribiendo la dirección oficial o desde el favorito corporativo.",
+      "senales": ["pedido de 'validar' o 'actualizar' la cuenta", "enlace acortado", "página de inicio de sesión inesperada"],
+      "accion": "Cerrar el mensaje, entrar por el canal oficial y reportar.",
+      "canales": ["correo", "SMS", "WhatsApp"],
+      "referencias": ["ISO/IEC 27002:2022 5.17 Información de autenticación", "PCI DSS v4.0.1 12.6.3.1"]
+    },
+    {
+      "id": "R03",
+      "tema": "malware",
+      "titulo": "Adjuntos inesperados",
+      "regla": "No abras adjuntos que no esperabas (facturas, comprimidos, documentos que piden habilitar macros), aunque parezcan de un proveedor conocido.",
+      "senales": ["archivo .zip, .exe o con macros", "factura o pedido que no reconoces", "presión para abrirlo ya"],
+      "accion": "No abrirlo y reportarlo a seguridad para que lo analicen.",
+      "canales": ["correo"],
+      "referencias": ["ISO/IEC 27002:2022 8.7 Protección contra el malware"]
+    },
+    {
+      "id": "R04",
+      "tema": "reporte",
+      "titulo": "Reportar, no reenviar",
+      "regla": "Reporta los correos sospechosos al área de seguridad con el botón de reporte; no los reenvíes a compañeros para preguntar.",
+      "senales": ["cualquier correo que genere duda", "compañeros recibiendo el mismo mensaje"],
+      "accion": "Usar el botón de reporte y borrar el correo después.",
+      "canales": ["correo"],
+      "referencias": ["ISO/IEC 27002:2022 6.8 Notificación de eventos de seguridad de la información"]
+    },
+    {
+      "id": "R05",
+      "tema": "smishing",
+      "titulo": "El banco no pide claves por SMS",
+      "regla": "{BANCO} nunca pide claves, tokens ni códigos por SMS: no respondas ni abras el enlace.",
+      "senales": ["SMS de número desconocido", "enlace para 'desbloquear' la cuenta", "pedido de clave o código"],
+      "accion": "Borrar el SMS y reportarlo a seguridad.",
+      "canales": ["SMS"],
+      "referencias": ["ISO/IEC 27002:2022 5.17 Información de autenticación", "PCI DSS v4.0.1 12.6.3.1"]
+    },
+    {
+      "id": "R06",
+      "tema": "smishing",
+      "titulo": "Premios y bloqueos urgentes",
+      "regla": "Desconfía de mensajes de premios, bloqueos o multas urgentes; verifica siempre por un canal oficial que tú elijas.",
+      "senales": ["premio que no pediste", "plazo de minutos u horas", "amenaza de bloqueo"],
+      "accion": "No responder y verificar por el canal oficial.",
+      "canales": ["SMS", "WhatsApp", "correo"],
+      "referencias": ["ISO/IEC 27002:2022 6.3 Concienciación, educación y formación en seguridad de la información"]
+    },
+    {
+      "id": "R07",
+      "tema": "vishing",
+      "titulo": "El código de verificación no se dicta",
+      "regla": "Nunca compartas por teléfono un código de verificación, token o clave, aunque quien llama diga ser del banco o de TI.",
+      "senales": ["llamada que pide 'el código que te llegó'", "conoce algunos de tus datos", "tono urgente o amable en exceso"],
+      "accion": "Colgar y reportar la llamada.",
+      "canales": ["llamada"],
+      "referencias": ["ISO/IEC 27002:2022 5.17 Información de autenticación", "ISO/IEC 27002:2022 8.5 Autenticación segura"]
+    },
+    {
+      "id": "R08",
+      "tema": "vishing",
+      "titulo": "Falso soporte técnico",
+      "regla": "Si te llama 'soporte técnico' pidiendo acceso a tu equipo, cuelga y comunícate tú al anexo oficial de mesa de ayuda.",
+      "senales": ["pide instalar un programa de acceso remoto", "llamada no solicitada", "dice que tu equipo tiene un virus"],
+      "accion": "Colgar y llamar al anexo oficial de mesa de ayuda.",
+      "canales": ["llamada"],
+      "referencias": ["ISO/IEC 27002:2022 6.3 Concienciación, educación y formación en seguridad de la información", "ISO/IEC 27002:2022 8.1 Dispositivos finales de usuario"]
+    },
+    {
+      "id": "R09",
+      "tema": "fraude_del_jefe",
+      "titulo": "Transferencia urgente del jefe",
+      "regla": "Cualquier pedido urgente de transferencia o pago de un 'jefe' por chat o correo se valida por otro canal antes de actuar.",
+      "senales": ["número nuevo con la foto del jefe", "pide confidencialidad", "urgencia y montos inusuales"],
+      "accion": "Llamar al jefe a su número conocido o consultar con su asistente.",
+      "canales": ["WhatsApp", "correo"],
+      "referencias": ["ISO/IEC 27002:2022 5.14 Transferencia de información", "PCI DSS v4.0.1 12.6.3.1"]
+    },
+    {
+      "id": "R10",
+      "tema": "fraude_del_jefe",
+      "titulo": "Cambio de cuenta de un proveedor",
+      "regla": "No cambies la cuenta bancaria de un proveedor o cliente por un pedido recibido por correo o chat sin validarlo con el procedimiento oficial.",
+      "senales": ["'cambiamos de cuenta' justo antes de un pago", "correo parecido al del proveedor", "presión por el plazo"],
+      "accion": "Validar llamando al contacto registrado del proveedor.",
+      "canales": ["correo", "WhatsApp"],
+      "referencias": ["ISO/IEC 27002:2022 5.14 Transferencia de información"]
+    },
+    {
+      "id": "R11",
+      "tema": "contrasenas",
+      "titulo": "La contraseña no se presta",
+      "regla": "No compartas tu contraseña con nadie: ni con compañeros, ni con tu jefe, ni con TI. Cada acceso queda registrado a tu nombre.",
+      "senales": ["'préstame tu usuario un ratito'", "'soy de TI, dame tu clave para revisar'"],
+      "accion": "Negarse amablemente y derivar a la mesa de ayuda.",
+      "canales": ["presencial", "llamada", "WhatsApp"],
+      "referencias": ["ISO/IEC 27002:2022 5.17 Información de autenticación"]
+    },
+    {
+      "id": "R12",
+      "tema": "contrasenas",
+      "titulo": "Contraseñas largas y sin post-it",
+      "regla": "Usa frases de contraseña largas y distintas para cada sistema; nunca las anotes en papeles a la vista.",
+      "senales": ["contraseña en un post-it del monitor", "la misma clave en todos los sistemas"],
+      "accion": "Cambiar la clave y usar el gestor de contraseñas corporativo.",
+      "canales": ["presencial"],
+      "referencias": ["ISO/IEC 27002:2022 5.17 Información de autenticación"]
+    },
+    {
+      "id": "R13",
+      "tema": "doble_factor",
+      "titulo": "Aprobaciones que no pediste",
+      "regla": "Si te llegan solicitudes de aprobación del doble factor que tú no iniciaste, recházalas y repórtalas: alguien tiene tu contraseña.",
+      "senales": ["notificaciones repetidas de aprobación", "aprobación a deshoras"],
+      "accion": "Rechazar, cambiar la contraseña y reportar.",
+      "canales": ["app"],
+      "referencias": ["ISO/IEC 27002:2022 8.5 Autenticación segura"]
+    },
+    {
+      "id": "R14",
+      "tema": "usb",
+      "titulo": "USB encontrado",
+      "regla": "No conectes memorias USB encontradas o de origen desconocido; entrégalas al área de seguridad.",
+      "senales": ["USB tirado en el estacionamiento o en un pasillo", "etiqueta llamativa como 'sueldos'"],
+      "accion": "Entregarlo a seguridad sin conectarlo.",
+      "canales": ["presencial"],
+      "referencias": ["ISO/IEC 27002:2022 7.10 Medios de almacenamiento", "ISO/IEC 27002:2022 8.7 Protección contra el malware"]
+    },
+    {
+      "id": "R15",
+      "tema": "pantalla",
+      "titulo": "Bloquea tu pantalla",
+      "regla": "Bloquea la pantalla cada vez que te levantas del puesto (Windows + L), aunque sea por un minuto.",
+      "senales": ["equipo desbloqueado sin nadie", "sesión abierta en ventanilla"],
+      "accion": "Bloquear con Windows + L antes de levantarse.",
+      "canales": ["presencial"],
+      "referencias": ["ISO/IEC 27002:2022 7.7 Escritorio y pantalla limpios"]
+    },
+    {
+      "id": "R16",
+      "tema": "escritorio_limpio",
+      "titulo": "Escritorio limpio",
+      "regla": "No dejes documentos con datos de clientes a la vista; guárdalos bajo llave al terminar y retira tus impresiones de inmediato.",
+      "senales": ["documentos sobre el escritorio al salir", "impresiones olvidadas en la impresora"],
+      "accion": "Guardar bajo llave y destruir lo que no se necesita.",
+      "canales": ["presencial"],
+      "referencias": ["ISO/IEC 27002:2022 7.7 Escritorio y pantalla limpios"]
+    },
+    {
+      "id": "R17",
+      "tema": "software",
+      "titulo": "Software no autorizado",
+      "regla": "No instales programas ni extensiones de navegador que no estén autorizados por TI, aunque prometan ayudarte a trabajar más rápido.",
+      "senales": ["'descarga esta herramienta gratis'", "extensión que pide leer todas las páginas"],
+      "accion": "Pedir la herramienta a TI por el canal oficial.",
+      "canales": ["web", "correo"],
+      "referencias": ["ISO/IEC 27002:2022 8.19 Instalación de software en sistemas operativos", "ISO/IEC 27002:2022 8.1 Dispositivos finales de usuario"]
+    },
+    {
+      "id": "R18",
+      "tema": "actualizaciones",
+      "titulo": "No postergues las actualizaciones",
+      "regla": "Instala las actualizaciones que envía TI y no las postergues: cierran puertas que los atacantes ya conocen.",
+      "senales": ["aviso de actualización pospuesto muchas veces"],
+      "accion": "Reiniciar y actualizar en el horario indicado por TI.",
+      "canales": ["presencial"],
+      "referencias": ["ISO/IEC 27002:2022 8.8 Gestión de vulnerabilidades técnicas"]
+    },
+    {
+      "id": "R19",
+      "tema": "qr",
+      "titulo": "Códigos QR pegados",
+      "regla": "No escanees códigos QR pegados en agencias, cajeros o lugares públicos sin verificar; revisa la dirección antes de abrirla.",
+      "senales": ["QR pegado encima de otro", "dirección que no es la oficial", "pide datos o un pago"],
+      "accion": "No abrirlo y avisar a seguridad para retirarlo.",
+      "canales": ["QR"],
+      "referencias": ["ISO/IEC 27002:2022 6.3 Concienciación, educación y formación en seguridad de la información"]
+    },
+    {
+      "id": "R20",
+      "tema": "web_falsa",
+      "titulo": "Páginas que imitan al banco",
+      "regla": "Revisa la dirección completa antes de ingresar datos: las páginas falsas copian el diseño de {BANCO} pero no su dirección.",
+      "senales": ["dirección con palabras extra", "diseño idéntico pero dirección extraña", "pide más datos de lo normal"],
+      "accion": "Cerrar la página y reportarla.",
+      "canales": ["web"],
+      "referencias": ["ISO/IEC 27002:2022 8.23 Filtrado web"]
+    },
+    {
+      "id": "R21",
+      "tema": "web_falsa",
+      "titulo": "Anuncios patrocinados",
+      "regla": "No entres a los sistemas del banco desde un buscador ni desde anuncios patrocinados; usa siempre el favorito oficial.",
+      "senales": ["primer resultado marcado como anuncio", "dirección parecida a la oficial"],
+      "accion": "Usar el favorito corporativo.",
+      "canales": ["web"],
+      "referencias": ["ISO/IEC 27002:2022 8.23 Filtrado web"]
+    },
+    {
+      "id": "R22",
+      "tema": "datos_clientes",
+      "titulo": "Datos de clientes fuera del banco",
+      "regla": "Nunca envíes datos de clientes a correos personales, chats o servicios externos, ni siquiera para 'avanzar desde casa'.",
+      "senales": ["'mándamelo a mi Gmail'", "subir archivos a servicios no autorizados"],
+      "accion": "Usar solo los canales corporativos autorizados.",
+      "canales": ["correo", "WhatsApp"],
+      "referencias": ["ISO/IEC 27002:2022 8.12 Prevención de fuga de datos", "ISO/IEC 27002:2022 5.34 Privacidad y protección de datos personales"]
+    },
+    {
+      "id": "R23",
+      "tema": "ingenieria_social",
+      "titulo": "Verificar la identidad del cliente",
+      "regla": "Antes de dar información de una cuenta, verifica la identidad del cliente con el procedimiento oficial, aunque insista o se moleste.",
+      "senales": ["'soy el titular, pero no tengo mi DNI'", "llama a nombre de un familiar", "se enoja para presionar"],
+      "accion": "Aplicar el procedimiento de verificación y no dar datos sin él.",
+      "canales": ["presencial", "llamada"],
+      "referencias": ["ISO/IEC 27002:2022 5.34 Privacidad y protección de datos personales", "PCI DSS v4.0.1 12.6.3.1"]
+    },
+    {
+      "id": "R24",
+      "tema": "acceso_fisico",
+      "titulo": "Nadie entra detrás de ti",
+      "regla": "No dejes pasar a nadie detrás de ti a zonas restringidas; cada persona marca su propia credencial.",
+      "senales": ["desconocido con las manos ocupadas pidiendo que le abras", "'olvidé mi fotocheck'"],
+      "accion": "Pedirle amablemente que marque su credencial o que llame a seguridad.",
+      "canales": ["presencial"],
+      "referencias": ["ISO/IEC 27002:2022 7.2 Entrada física"]
+    },
+    {
+      "id": "R25",
+      "tema": "acceso_fisico",
+      "titulo": "Credencial visible",
+      "regla": "Lleva tu credencial visible dentro del banco y reporta a personas sin identificación en áreas internas.",
+      "senales": ["persona sin credencial en un área interna", "'vengo a revisar la impresora'"],
+      "accion": "Preguntar con amabilidad y avisar a seguridad.",
+      "canales": ["presencial"],
+      "referencias": ["ISO/IEC 27002:2022 7.2 Entrada física"]
+    },
+    {
+      "id": "R26",
+      "tema": "trabajo_remoto",
+      "titulo": "Wi-Fi públicas",
+      "regla": "No te conectes a los sistemas del banco desde redes Wi-Fi públicas sin la VPN corporativa.",
+      "senales": ["red abierta de cafetería o aeropuerto", "red con nombre parecido a la de la oficina"],
+      "accion": "Usar la VPN o los datos móviles.",
+      "canales": ["teletrabajo"],
+      "referencias": ["ISO/IEC 27002:2022 6.7 Trabajo remoto"]
+    },
+    {
+      "id": "R27",
+      "tema": "trabajo_remoto",
+      "titulo": "Pantalla en casa",
+      "regla": "En teletrabajo, cuida que nadie vea tu pantalla y no dejes el equipo del banco desatendido ni en manos de familiares.",
+      "senales": ["familiares usando la laptop", "videollamada con documentos visibles"],
+      "accion": "Bloquear el equipo y trabajar en un espacio reservado.",
+      "canales": ["teletrabajo"],
+      "referencias": ["ISO/IEC 27002:2022 6.7 Trabajo remoto", "ISO/IEC 27002:2022 8.1 Dispositivos finales de usuario"]
+    },
+    {
+      "id": "R28",
+      "tema": "redes_sociales",
+      "titulo": "Lo interno no se publica",
+      "regla": "No publiques en redes sociales fotos de tu puesto, pantallas, credencial ni información interna del banco.",
+      "senales": ["foto del primer día con el fotocheck", "pantalla visible en una historia"],
+      "accion": "Borrar la publicación y revisar qué se ve antes de publicar.",
+      "canales": ["redes sociales"],
+      "referencias": ["ISO/IEC 27002:2022 5.10 Uso aceptable de la información y otros activos asociados"]
+    },
+    {
+      "id": "R29",
+      "tema": "incidente",
+      "titulo": "Si ya caíste, repórtalo ya",
+      "regla": "Si hiciste clic o entregaste datos, repórtalo de inmediato a seguridad: avisar rápido reduce el daño y no trae sanción por reportar.",
+      "senales": ["la página pidió datos después del clic", "comportamiento extraño del equipo"],
+      "accion": "Desconectar el equipo de la red si lo indica seguridad y reportar de inmediato.",
+      "canales": ["correo", "SMS", "web", "llamada"],
+      "referencias": ["ISO/IEC 27002:2022 6.8 Notificación de eventos de seguridad de la información", "ISO/IEC 27002:2022 5.26 Respuesta a incidentes de seguridad de la información"]
+    },
+    {
+      "id": "R30",
+      "tema": "deepfake",
+      "titulo": "Audios y videos falsos",
+      "regla": "Desconfía de audios o videos del gerente pidiendo pagos o datos: pueden ser falsificados con IA. Valida siempre por otro canal.",
+      "senales": ["audio de voz conocida con pedido inusual", "video corto y de mala calidad", "urgencia y secreto"],
+      "accion": "Validar llamando al número conocido de la persona.",
+      "canales": ["WhatsApp", "llamada"],
+      "referencias": ["ISO/IEC 27002:2022 5.14 Transferencia de información", "ISO/IEC 27002:2022 6.3 Concienciación, educación y formación en seguridad de la información"]
+    }
+  ]
+}

@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PERSONAL
+dmc/
+# Proyecto v3 original (se publica en ejecucion_modal_v3/)
+historietas-ciberseguridad-v3/
+
+proyecto.rar

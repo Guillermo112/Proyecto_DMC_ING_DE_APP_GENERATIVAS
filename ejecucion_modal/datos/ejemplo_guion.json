@@ -1,0 +1,62 @@
+{
+  "id": "EJEMPLO",
+  "pedido": "Haz una historieta para los cajeros sobre los SMS que dicen que su cuenta está bloqueada.",
+  "guion": {
+    "titulo": "El SMS del bloqueo",
+    "tema": "smishing",
+    "regla_id": "R05",
+    "leccion": "{BANCO} nunca pide claves ni códigos por SMS: no respondas ni abras el enlace.",
+    "personajes": ["Ana", "El Pescador"],
+    "vinetas": [
+      {
+        "n": 1,
+        "escena": "[PESCADOR] typing on a laptop in a dark room, a phone beside him showing a fake bank message with a link",
+        "dialogos": [
+          {"personaje": "El Pescador", "texto": "Un SMS de 'cuenta bloqueada' y alguien morderá el anzuelo."}
+        ]
+      },
+      {
+        "n": 2,
+        "escena": "[ANA] at her bank teller desk during a short break, her smartphone lighting up with a new message",
+        "dialogos": [
+          {"personaje": "Ana", "texto": "¿Un mensaje del banco a esta hora?"}
+        ]
+      },
+      {
+        "n": 3,
+        "escena": "close-up of [ANA] reading her phone with a worried face, her thumb hovering over a link",
+        "dialogos": [
+          {"personaje": "Ana", "texto": "Dice que mi cuenta está bloqueada y que entre al enlace en 10 minutos..."},
+          {"personaje": "Narrador", "texto": "El miedo y la prisa son el anzuelo favorito del estafador."}
+        ]
+      },
+      {
+        "n": 4,
+        "escena": "[ANA] frowning and pointing at an unknown number and a strange link on her phone screen",
+        "dialogos": [
+          {"personaje": "Ana", "texto": "Número desconocido, enlace raro y me piden mi clave. ¡Es un engaño!"}
+        ]
+      },
+      {
+        "n": 5,
+        "escena": "[ANA] deleting the message on her phone and clicking a report button on her work computer",
+        "dialogos": [
+          {"personaje": "Ana", "texto": "Lo borro y lo reporto a seguridad, sin abrir nada."}
+        ]
+      },
+      {
+        "n": 6,
+        "escena": "[ANA] smiling with a thumbs up at her teller desk, a shield icon glowing on her computer screen",
+        "dialogos": [
+          {"personaje": "Ana", "texto": "¡Hoy no hubo pesca!"},
+          {"personaje": "Narrador", "texto": "{BANCO} nunca pide claves ni códigos por SMS."}
+        ]
+      }
+    ],
+    "pregunta": {
+      "texto": "¿Qué haces si un SMS del banco te pide tu clave para desbloquear tu cuenta?",
+      "opciones": ["A) Entro rápido al enlace", "B) Lo borro y lo reporto a seguridad", "C) Respondo con mi clave"],
+      "respuesta": "B"
+    }
+  }
+}
